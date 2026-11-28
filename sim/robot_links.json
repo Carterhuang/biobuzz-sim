@@ -1,0 +1,1027 @@
+{
+ "axes": {
+  "flywheel": [
+   -0.1,
+   0.0,
+   0.211
+  ],
+  "feeder": [
+   0.064,
+   0.0,
+   0.189
+  ],
+  "intake_low": [
+   0.1799959108077242,
+   0.0,
+   0.052486009157987824
+  ],
+  "intake_high": [
+   0.13690137274868994,
+   0.0,
+   0.17088727937701229
+  ]
+ },
+ "wheels": {
+  "wheel_left_back": {
+   "center": [
+    -0.144,
+    0.19425,
+    0.04500000000000001
+   ],
+   "radius": 0.04510851329547996,
+   "kind": "omni",
+   "width": 0.018
+  },
+  "wheel_left_mid": {
+   "center": [
+    0.0,
+    0.19325,
+    0.045
+   ],
+   "radius": 0.045,
+   "kind": "grip",
+   "width": 0.018
+  },
+  "wheel_left_front": {
+   "center": [
+    0.144,
+    0.19325,
+    0.045
+   ],
+   "radius": 0.045,
+   "kind": "traction",
+   "width": 0.018
+  },
+  "wheel_right_back": {
+   "center": [
+    -0.144,
+    -0.19425,
+    0.04500000000000001
+   ],
+   "radius": 0.04510851329547996,
+   "kind": "omni",
+   "width": 0.018
+  },
+  "wheel_right_mid": {
+   "center": [
+    0.0,
+    -0.19325,
+    0.045
+   ],
+   "radius": 0.045,
+   "kind": "grip",
+   "width": 0.018
+  },
+  "wheel_right_front": {
+   "center": [
+    0.144,
+    -0.19325,
+    0.045
+   ],
+   "radius": 0.045,
+   "kind": "traction",
+   "width": 0.018
+  }
+ },
+ "links": {
+  "chassis": {
+   "mass": 6.093184180801429,
+   "com": [
+    -0.021535852791405012,
+    0.024671600786210432,
+    0.10517430991979917
+   ],
+   "inertia": [
+    [
+     0.0967235241815877,
+     -0.006402047907250711,
+     -0.0046522329898020815
+    ],
+    [
+     -0.006402047907250711,
+     0.1083739383745636,
+     -0.010137711975822052
+    ],
+    [
+     -0.0046522329898020815,
+     -0.010137711975822052,
+     0.16927940816185003
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "chassis_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis1.stl",
+     "rgba": [
+      0.12,
+      0.15,
+      0.18,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis2.stl",
+     "rgba": [
+      0.63,
+      0.82,
+      0.89,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis3.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis4.stl",
+     "rgba": [
+      0.86,
+      0.08,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis5.stl",
+     "rgba": [
+      0.87,
+      0.57,
+      0.12,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [
+    {
+     "file": "col_00.stl",
+     "part": "Left 408 mm C-channel 1"
+    },
+    {
+     "file": "col_01.stl",
+     "part": "Left 408 mm C-channel 2"
+    },
+    {
+     "file": "col_02.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_03.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_04.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_05.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_06.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_07.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_08.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_09.stl",
+     "part": "Right 408 mm C-channel 1"
+    },
+    {
+     "file": "col_10.stl",
+     "part": "Right 408 mm C-channel 2"
+    },
+    {
+     "file": "col_11.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_12.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_13.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_14.stl",
+     "part": "40 mm drivetrain standoff"
+    },
+    {
+     "file": "col_15.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_16.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_17.stl",
+     "part": "90 mm drive hex shaft"
+    },
+    {
+     "file": "col_18.stl",
+     "part": "248 mm chassis cross C-channel"
+    },
+    {
+     "file": "col_19.stl",
+     "part": "248 mm chassis cross C-channel"
+    },
+    {
+     "file": "col_20.stl",
+     "part": "420 mm chassis cross extrusion"
+    },
+    {
+     "file": "col_21.stl",
+     "part": "420 mm chassis cross extrusion"
+    },
+    {
+     "file": "col_22.stl",
+     "part": "248 mm chassis extrusion"
+    },
+    {
+     "file": "col_23.stl",
+     "part": "248 mm chassis extrusion"
+    },
+    {
+     "file": "col_24.stl",
+     "part": "120 mm rear upright"
+    },
+    {
+     "file": "col_25.stl",
+     "part": "120 mm rear upright"
+    },
+    {
+     "file": "col_26.stl",
+     "part": "278.5 mm launcher floor side rail"
+    },
+    {
+     "file": "col_27.stl",
+     "part": "278.5 mm launcher floor side rail"
+    },
+    {
+     "file": "col_28.stl",
+     "part": "218 mm launcher floor crossbar"
+    },
+    {
+     "file": "col_29.stl",
+     "part": "218 mm launcher floor crossbar"
+    },
+    {
+     "file": "col_30.stl",
+     "part": "83 mm floor upright"
+    },
+    {
+     "file": "col_31.stl",
+     "part": "83 mm floor upright"
+    },
+    {
+     "file": "col_32.stl",
+     "part": "323 mm upper launcher rail"
+    },
+    {
+     "file": "col_33.stl",
+     "part": "323 mm upper launcher rail"
+    },
+    {
+     "file": "col_34.stl",
+     "part": "218 mm upper rear crossbar"
+    },
+    {
+     "file": "col_35.stl",
+     "part": "Feeder servo body"
+    },
+    {
+     "file": "col_36.stl",
+     "part": "Bent launcher floor panel 1"
+    },
+    {
+     "file": "col_37.stl",
+     "part": "Bent launcher floor panel 2"
+    },
+    {
+     "file": "col_38.stl",
+     "part": "Bent launcher floor panel 3"
+    },
+    {
+     "file": "col_39.stl",
+     "part": "Bent launcher floor panel 4"
+    },
+    {
+     "file": "col_40.stl",
+     "part": "Bent launcher floor panel 5"
+    },
+    {
+     "file": "col_41.stl",
+     "part": "Bent launcher floor panel 6"
+    },
+    {
+     "file": "col_42.stl",
+     "part": "Bent launcher floor panel 7"
+    },
+    {
+     "file": "col_43.stl",
+     "part": "Bent launcher floor panel 8"
+    },
+    {
+     "file": "col_44.stl",
+     "part": "Bent launcher floor panel 9"
+    },
+    {
+     "file": "col_45.stl",
+     "part": "Bent launcher floor panel 10"
+    },
+    {
+     "file": "col_46.stl",
+     "part": "Bent launcher floor panel 11"
+    },
+    {
+     "file": "col_47.stl",
+     "part": "Bent launcher floor panel 12"
+    },
+    {
+     "file": "col_48.stl",
+     "part": "Bent launcher floor panel 13"
+    },
+    {
+     "file": "col_49.stl",
+     "part": "Bent launcher floor panel 14"
+    },
+    {
+     "file": "col_50.stl",
+     "part": "Bent launcher floor panel 15"
+    },
+    {
+     "file": "col_51.stl",
+     "part": "Bent launcher floor panel 16"
+    },
+    {
+     "file": "col_52.stl",
+     "part": "Bent launcher floor panel 17"
+    },
+    {
+     "file": "col_53.stl",
+     "part": "225 mm inclined intake rail"
+    },
+    {
+     "file": "col_54.stl",
+     "part": "225 mm inclined intake rail"
+    },
+    {
+     "file": "col_55.stl",
+     "part": "248 mm intake top crossbar"
+    },
+    {
+     "file": "col_56.stl",
+     "part": "248 x 64 mm intake lid"
+    },
+    {
+     "file": "col_57.stl",
+     "part": "248 x 112 mm intake floor"
+    },
+    {
+     "file": "col_58.stl",
+     "part": "200 x 72 mm intake side"
+    },
+    {
+     "file": "col_59.stl",
+     "part": "REV Control Hub enclosure"
+    },
+    {
+     "file": "col_60.stl",
+     "part": "12V slim battery"
+    },
+    {
+     "file": "col_61.stl",
+     "part": "Battery holder"
+    }
+   ],
+   "bmin": [
+    -0.2155,
+    -0.21,
+    0.022434848925057482
+   ],
+   "bmax": [
+    0.21803094868085957,
+    0.213,
+    0.2563151768840367
+   ],
+   "nparts": 324
+  },
+  "wheel_left_back": {
+   "mass": 0.09357297736814908,
+   "com": [
+    -0.14399999999999896,
+    0.19048981721844485,
+    0.04483978034287537
+   ],
+   "inertia": [
+    [
+     4.882796537903927e-05,
+     4.711715594983246e-20,
+     -1.4754817867588137e-18
+    ],
+    [
+     4.711715594983246e-20,
+     9.398635151509477e-05,
+     -5.917083120291764e-09
+    ],
+    [
+     -1.4754817867588137e-18,
+     -5.917083120291764e-09,
+     4.877736407652541e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_left_back_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_back_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.188993,
+    0.183,
+    -0.00010851329547995406
+   ],
+   "bmax": [
+    -0.099007,
+    0.20550000000000002,
+    0.09010851329547998
+   ],
+   "nparts": 12
+  },
+  "wheel_left_mid": {
+   "mass": 0.08955935002594802,
+   "com": [
+    4.986664311747195e-18,
+    0.19052838597006413,
+    0.04477373916086795
+   ],
+   "inertia": [
+    [
+     4.799652328918928e-05,
+     2.315507950519058e-22,
+     3.82840076963241e-21
+    ],
+    [
+     2.315507950519058e-22,
+     9.070936451954271e-05,
+     -9.28072426977781e-09
+    ],
+    [
+     3.82840076963241e-21,
+     -9.28072426977781e-09,
+     4.790611635979243e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_left_mid_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_mid_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.0449547,
+    0.181,
+    0.0
+   ],
+   "bmax": [
+    0.0449547,
+    0.20550000000000002,
+    0.09
+   ],
+   "nparts": 12
+  },
+  "wheel_left_front": {
+   "mass": 0.09957701065434003,
+   "com": [
+    0.14400000000000043,
+    0.19047522920933693,
+    0.044844139582997586
+   ],
+   "inertia": [
+    [
+     4.6488205817976485e-05,
+     1.774159202654594e-20,
+     -3.3668261774449647e-19
+    ],
+    [
+     1.774159202654594e-20,
+     8.946676478359587e-05,
+     -5.949242249200025e-09
+    ],
+    [
+     -3.3668261774449647e-19,
+     -5.949242249200025e-09,
+     4.640041732287191e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_left_front_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_front_vis1.stl",
+     "rgba": [
+      0.12,
+      0.15,
+      0.18,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_front_vis2.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.09904529999999999,
+    0.181,
+    0.0
+   ],
+   "bmax": [
+    0.18895469999999998,
+    0.20550000000000002,
+    0.09
+   ],
+   "nparts": 53
+  },
+  "wheel_right_back": {
+   "mass": 0.0935729773681608,
+   "com": [
+    -0.1440000000000008,
+    -0.19052162658451632,
+    0.04483978034287644
+   ],
+   "inertia": [
+    [
+     4.882495481950671e-05,
+     3.505624235804501e-20,
+     1.8626546976259994e-18
+    ],
+    [
+     3.505624235804501e-20,
+     9.398635151510628e-05,
+     6.393976463675919e-09
+    ],
+    [
+     1.8626546976259994e-18,
+     6.393976463675919e-09,
+     4.877435351699549e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_right_back_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_back_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.188993,
+    -0.20550000000000002,
+    -0.00010851329547995406
+   ],
+   "bmax": [
+    -0.099007,
+    -0.183,
+    0.09010851329547998
+   ],
+   "nparts": 12
+  },
+  "wheel_right_mid": {
+   "mass": 0.0895593500259482,
+   "com": [
+    7.710505973601137e-18,
+    -0.1905283859700641,
+    0.04477373916086795
+   ],
+   "inertia": [
+    [
+     4.799652328918941e-05,
+     -3.6389452185690596e-22,
+     2.6392052432036032e-21
+    ],
+    [
+     -3.6389452185690596e-22,
+     9.070936451954304e-05,
+     9.280724269777124e-09
+    ],
+    [
+     2.6392052432036032e-21,
+     9.280724269777124e-09,
+     4.790611635979257e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_right_mid_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_mid_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.0449547,
+    -0.20550000000000002,
+    0.0
+   ],
+   "bmax": [
+    0.0449547,
+    -0.181,
+    0.09
+   ],
+   "nparts": 12
+  },
+  "wheel_right_front": {
+   "mass": 0.0995770106543464,
+   "com": [
+    0.14400000000000035,
+    -0.19047522920933854,
+    0.04484413958299791
+   ],
+   "inertia": [
+    [
+     4.648820581797937e-05,
+     -1.3343728306048182e-20,
+     2.0671708668127077e-19
+    ],
+    [
+     -1.3343728306048182e-20,
+     8.946676478359979e-05,
+     5.949242249207428e-09
+    ],
+    [
+     2.0671708668127077e-19,
+     5.949242249207428e-09,
+     4.640041732287363e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_right_front_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_front_vis1.stl",
+     "rgba": [
+      0.12,
+      0.15,
+      0.18,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_front_vis2.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.09904529999999999,
+    -0.20550000000000002,
+    0.0
+   ],
+   "bmax": [
+    0.18895469999999998,
+    -0.181,
+    0.09
+   ],
+   "nparts": 53
+  },
+  "flywheel": {
+   "mass": 0.4921187299604256,
+   "com": [
+    -0.09999999999999994,
+    -0.024885381085270577,
+    0.2108300725377436
+   ],
+   "inertia": [
+    [
+     0.0006197038451454935,
+     -8.027911600365339e-21,
+     -9.582612021743027e-21
+    ],
+    [
+     -8.027911600365339e-21,
+     0.0004443515730801781,
+     -1.5838279454656735e-07
+    ],
+    [
+     -9.582612021743027e-21,
+     -1.5838279454656735e-07,
+     0.0006193768056079836
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "flywheel_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "flywheel_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.1449547,
+    -0.126,
+    0.16599999999999998
+   ],
+   "bmax": [
+    -0.055045300000000005,
+    0.126,
+    0.256
+   ],
+   "nparts": 9
+  },
+  "feeder": {
+   "mass": 0.11823554868746264,
+   "com": [
+    0.06400000000000002,
+    0.0013335622106679845,
+    0.18894391442717956
+   ],
+   "inertia": [
+    [
+     0.0005173710495980419,
+     2.2531842701220406e-19,
+     2.373463257672474e-22
+    ],
+    [
+     2.2531842701220406e-19,
+     1.2988448323002135e-05,
+     -1.5701537992221366e-07
+    ],
+    [
+     2.373463257672474e-22,
+     -1.5701537992221366e-07,
+     0.0005173636130552754
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "feeder_vis0.stl",
+     "rgba": [
+      0.06,
+      0.07,
+      0.07,
+      1.0
+     ]
+    },
+    {
+     "file": "feeder_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    },
+    {
+     "file": "feeder_vis2.stl",
+     "rgba": [
+      0.85,
+      0.88,
+      0.9,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.03920660000000001,
+    -0.126,
+    0.1642066
+   ],
+   "bmax": [
+    0.0887934,
+    0.135,
+    0.2137934
+   ],
+   "nparts": 6
+  },
+  "intake_low": {
+   "mass": 0.07096212504669014,
+   "com": [
+    0.17999591080772412,
+    -1.2471160111242622e-16,
+    0.05246589075149794
+   ],
+   "inertia": [
+    [
+     0.00048116939383271626,
+     3.4004141238885863e-19,
+     4.343127076951477e-21
+    ],
+    [
+     3.4004141238885863e-19,
+     6.308390511461985e-06,
+     1.5691285347885914e-19
+    ],
+    [
+     4.343127076951477e-21,
+     1.5691285347885914e-19,
+     0.000481168727119686
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "intake_low_vis0.stl",
+     "rgba": [
+      0.12,
+      0.15,
+      0.18,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_low_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.14749591080772417,
+    -0.154,
+    0.019986009157987823
+   ],
+   "bmax": [
+    0.2124959108077242,
+    0.154,
+    0.08498600915798782
+   ],
+   "nparts": 21
+  },
+  "intake_high": {
+   "mass": 0.0709621250466768,
+   "com": [
+    0.13690137274868988,
+    5.221462747954631e-16,
+    0.17086716097052235
+   ],
+   "inertia": [
+    [
+     0.00048116939383261245,
+     -7.665612459034025e-21,
+     -3.4970458651915206e-21
+    ],
+    [
+     -7.665612459034025e-21,
+     6.308390511461824e-06,
+     4.491392202815928e-19
+    ],
+    [
+     -3.4970458651915206e-21,
+     4.491392202815928e-19,
+     0.0004811687271195821
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "intake_high_vis0.stl",
+     "rgba": [
+      0.12,
+      0.15,
+      0.18,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_high_vis1.stl",
+     "rgba": [
+      0.66,
+      0.7,
+      0.74,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.10440137274868994,
+    -0.154,
+    0.13838727937701226
+   ],
+   "bmax": [
+    0.16940137274868994,
+    0.154,
+    0.2033872793770123
+   ],
+   "nparts": 21
+  }
+ }
+}

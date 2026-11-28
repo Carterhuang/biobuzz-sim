@@ -1,0 +1,3212 @@
+[
+ {
+  "name": "Left 408 mm C-channel 1",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.14294
+ },
+ {
+  "name": "Left 408 mm C-channel 2",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.14294
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Omni wheel hub 90 mm envelope",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.05996
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni axle collar",
+  "group": "Wheels",
+  "link": "wheel_left_back",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Grip 90 mm tire",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.05644
+ },
+ {
+  "name": "Grip wheel central hub",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.01057
+ },
+ {
+  "name": "Grip wheel rim",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.01542
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Grip axle collar",
+  "group": "Wheels",
+  "link": "wheel_left_mid",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Traction 90 mm tire",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 0.03762
+ },
+ {
+  "name": "Traction wheel central hub",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 0.01057
+ },
+ {
+  "name": "Traction wheel rim",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 0.01542
+ },
+ {
+  "name": "Traction wheel perforated face",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 0.03046
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction axle collar",
+  "group": "Wheels",
+  "link": "wheel_left_front",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "Right 408 mm C-channel 1",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.14294
+ },
+ {
+  "name": "Right 408 mm C-channel 2",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.14294
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "40 mm drivetrain standoff",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.00305
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Omni wheel hub 90 mm envelope",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.05996
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni perimeter roller",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.003
+ },
+ {
+  "name": "Omni axle collar",
+  "group": "Wheels",
+  "link": "wheel_right_back",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Grip 90 mm tire",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.05644
+ },
+ {
+  "name": "Grip wheel central hub",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.01057
+ },
+ {
+  "name": "Grip wheel rim",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.01542
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Wheel spoke",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00044
+ },
+ {
+  "name": "Grip axle collar",
+  "group": "Wheels",
+  "link": "wheel_right_mid",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "90 mm drive hex shaft",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.01377
+ },
+ {
+  "name": "Traction 90 mm tire",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 0.03762
+ },
+ {
+  "name": "Traction wheel central hub",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 0.01057
+ },
+ {
+  "name": "Traction wheel rim",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 0.01542
+ },
+ {
+  "name": "Traction wheel perforated face",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 0.03046
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction tread",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 4e-05
+ },
+ {
+  "name": "Traction axle collar",
+  "group": "Wheels",
+  "link": "wheel_right_front",
+  "mass": 0.00364
+ },
+ {
+  "name": "10T drive sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.01199
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "Drive chain link",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00039
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "20:1 UltraPlanetary drive motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.17667
+ },
+ {
+  "name": "248 mm chassis cross C-channel",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.08696
+ },
+ {
+  "name": "248 mm chassis cross C-channel",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.08696
+ },
+ {
+  "name": "420 mm chassis cross extrusion",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.16926
+ },
+ {
+  "name": "420 mm chassis cross extrusion",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.16926
+ },
+ {
+  "name": "248 mm chassis extrusion",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.09994
+ },
+ {
+  "name": "248 mm chassis extrusion",
+  "group": "Drivetrain",
+  "link": "chassis",
+  "mass": 0.09994
+ },
+ {
+  "name": "120 mm rear upright",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.04836
+ },
+ {
+  "name": "70 mm sign-holder post",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.01254
+ },
+ {
+  "name": "70 mm sign-holder post",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.01254
+ },
+ {
+  "name": "Adjustable 7 x 3 in alliance sign",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.04877
+ },
+ {
+  "name": "120 mm rear upright",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.04836
+ },
+ {
+  "name": "70 mm sign-holder post",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.01254
+ },
+ {
+  "name": "70 mm sign-holder post",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.01254
+ },
+ {
+  "name": "Adjustable 7 x 3 in alliance sign",
+  "group": "Sign holders",
+  "link": "chassis",
+  "mass": 0.04877
+ },
+ {
+  "name": "278.5 mm launcher floor side rail",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.04988
+ },
+ {
+  "name": "278.5 mm launcher floor side rail",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.04988
+ },
+ {
+  "name": "218 mm launcher floor crossbar",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.03905
+ },
+ {
+  "name": "218 mm launcher floor crossbar",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.03905
+ },
+ {
+  "name": "83 mm floor upright",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.01487
+ },
+ {
+  "name": "83 mm floor upright",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.01487
+ },
+ {
+  "name": "323 mm upper launcher rail",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.13017
+ },
+ {
+  "name": "323 mm upper launcher rail",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.13017
+ },
+ {
+  "name": "218 mm upper rear crossbar",
+  "group": "Launcher structure",
+  "link": "chassis",
+  "mass": 0.08785
+ },
+ {
+  "name": "252 mm flywheel shaft",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.03854
+ },
+ {
+  "name": "90 mm launcher grip tire",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.0743
+ },
+ {
+  "name": "Launcher grip hub",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.08883
+ },
+ {
+  "name": "90 mm launcher grip tire",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.0743
+ },
+ {
+  "name": "Launcher grip hub",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.08883
+ },
+ {
+  "name": "90T flywheel gear",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.03183
+ },
+ {
+  "name": "90T flywheel gear",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.03183
+ },
+ {
+  "name": "90T flywheel gear",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.03183
+ },
+ {
+  "name": "90T flywheel gear",
+  "group": "Launcher",
+  "link": "flywheel",
+  "mass": 0.03183
+ },
+ {
+  "name": "Flywheel bearing block",
+  "group": "Launcher",
+  "link": "chassis",
+  "mass": 0.03175
+ },
+ {
+  "name": "Flywheel bent foot",
+  "group": "Launcher",
+  "link": "chassis",
+  "mass": 0.01166
+ },
+ {
+  "name": "Flywheel bearing block",
+  "group": "Launcher",
+  "link": "chassis",
+  "mass": 0.03175
+ },
+ {
+  "name": "Flywheel bent foot",
+  "group": "Launcher",
+  "link": "chassis",
+  "mass": 0.01166
+ },
+ {
+  "name": "1:1 launcher HD Hex motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.12
+ },
+ {
+  "name": "1:1 launcher HD Hex motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.12
+ },
+ {
+  "name": "1:1 launcher HD Hex motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.12
+ },
+ {
+  "name": "252 mm feeder shaft",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.03854
+ },
+ {
+  "name": "1 in feeder grip wheel",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.0164
+ },
+ {
+  "name": "1 in feeder grip wheel",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.0164
+ },
+ {
+  "name": "1 in feeder grip wheel",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.0164
+ },
+ {
+  "name": "1 in feeder grip wheel",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.0164
+ },
+ {
+  "name": "Feeder pillow bearing",
+  "group": "Feeder",
+  "link": "chassis",
+  "mass": 0.02138
+ },
+ {
+  "name": "Feeder pillow bearing",
+  "group": "Feeder",
+  "link": "chassis",
+  "mass": 0.02138
+ },
+ {
+  "name": "60T feeder gear",
+  "group": "Feeder",
+  "link": "feeder",
+  "mass": 0.01411
+ },
+ {
+  "name": "60T feeder gear",
+  "group": "Feeder",
+  "link": "chassis",
+  "mass": 0.01411
+ },
+ {
+  "name": "Feeder servo body",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.06
+ },
+ {
+  "name": "Bent launcher floor panel 1",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.0383
+ },
+ {
+  "name": "Bent launcher floor panel 2",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 3",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 4",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 5",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 6",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 7",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 8",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 9",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 10",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 11",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 12",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 13",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 14",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 15",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 16",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "Bent launcher floor panel 17",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.00175
+ },
+ {
+  "name": "225 mm inclined intake rail",
+  "group": "Intake",
+  "link": "chassis",
+  "mass": 0.09067
+ },
+ {
+  "name": "225 mm inclined intake rail",
+  "group": "Intake",
+  "link": "chassis",
+  "mass": 0.09067
+ },
+ {
+  "name": "248 mm intake top crossbar",
+  "group": "Intake",
+  "link": "chassis",
+  "mass": 0.09994
+ },
+ {
+  "name": "308 mm intake hex shaft",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.04711
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_low",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake 20T sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.05977
+ },
+ {
+  "name": "308 mm intake hex shaft",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.04711
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake flap hub",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00261
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Flexible intake paddle",
+  "group": "Intake",
+  "link": "intake_high",
+  "mass": 0.00084
+ },
+ {
+  "name": "Intake 20T sprocket",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.05977
+ },
+ {
+  "name": "Intake chain span",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00885
+ },
+ {
+  "name": "Intake chain span",
+  "group": "Transmission",
+  "link": "chassis",
+  "mass": 0.00885
+ },
+ {
+  "name": "Core Hex intake motor",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.32
+ },
+ {
+  "name": "248 x 64 mm intake lid",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.03809
+ },
+ {
+  "name": "248 x 112 mm intake floor",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.06666
+ },
+ {
+  "name": "200 x 72 mm intake side",
+  "group": "Polycarbonate",
+  "link": "chassis",
+  "mass": 0.03456
+ },
+ {
+  "name": "REV Control Hub enclosure",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.25
+ },
+ {
+  "name": "Control Hub orange connector bank",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.0
+ },
+ {
+  "name": "12V slim battery",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.57
+ },
+ {
+  "name": "Battery holder",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.05
+ },
+ {
+  "name": "Power switch",
+  "group": "Motors & electronics",
+  "link": "chassis",
+  "mass": 0.02268
+ },
+ {
+  "name": "Pusher 120 mm extrusion",
+  "group": "Pollen pusher",
+  "link": "chassis",
+  "mass": 0.04836
+ },
+ {
+  "name": "Pusher 63 mm link",
+  "group": "Pollen pusher",
+  "link": "chassis",
+  "mass": 0.02539
+ },
+ {
+  "name": "Pusher 83 mm transverse link",
+  "group": "Pollen pusher",
+  "link": "chassis",
+  "mass": 0.03345
+ },
+ {
+  "name": "Pusher servo",
+  "group": "Pollen pusher",
+  "link": "chassis",
+  "mass": 0.06
+ },
+ {
+  "name": "Pusher double servo arm",
+  "group": "Pollen pusher",
+  "link": "chassis",
+  "mass": 0.00389
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "90 degree mounting bracket",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00729
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "M3 visible screw head",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "Intake/rail gusset",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00829
+ },
+ {
+  "name": "Intake/rail gusset",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00829
+ },
+ {
+  "name": "Intake/rail gusset",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00829
+ },
+ {
+  "name": "Intake/rail gusset",
+  "group": "Brackets & fasteners",
+  "link": "chassis",
+  "mass": 0.00829
+ }
+]

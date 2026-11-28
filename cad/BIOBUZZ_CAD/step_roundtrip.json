@@ -1,0 +1,12 @@
+{
+  "field": {
+    "solids_reimported": 385,
+    "all_solids_valid": true,
+    "seconds": 1.29
+  },
+  "robot": {
+    "solids_reimported": 535,
+    "all_solids_valid": true,
+    "seconds": 6.51
+  }
+}

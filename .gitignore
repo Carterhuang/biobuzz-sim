@@ -1,0 +1,9 @@
+.venv/
+.deploy-credentials
+.fly-app
+sim/_world.xml
+__pycache__/
+cad_src/
+sim/_world_*.xml
+*.pyc
+.vscode/

@@ -1,0 +1,1398 @@
+{
+ "design": "andymark",
+ "origin_raw": [
+  -0.2915,
+  0.24,
+  0.0
+ ],
+ "links": {
+  "chassis": {
+   "mass": 5.706020977936827,
+   "com": [
+    -0.03345365429878741,
+    0.031133013145055326,
+    0.12012020820642919
+   ],
+   "inertia": [
+    [
+     0.11080002722589158,
+     -0.01103495478297451,
+     -0.009152297579342399
+    ],
+    [
+     -0.01103495478297451,
+     0.12268497388148536,
+     -0.020949059764463884
+    ],
+    [
+     -0.009152297579342399,
+     -0.020949059764463884,
+     0.14350861574312065
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "chassis_vis0.stl",
+     "rgba": [
+      0.07,
+      0.07,
+      0.08,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis1.stl",
+     "rgba": [
+      0.1,
+      0.1,
+      0.11,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis2.stl",
+     "rgba": [
+      0.12,
+      0.12,
+      0.12,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis3.stl",
+     "rgba": [
+      0.12,
+      0.12,
+      0.13,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis4.stl",
+     "rgba": [
+      0.25,
+      0.7,
+      0.25,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis5.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis6.stl",
+     "rgba": [
+      0.6,
+      0.62,
+      0.66,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis7.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    },
+    {
+     "file": "chassis_vis8.stl",
+     "rgba": [
+      0.8,
+      0.9,
+      0.95,
+      0.45
+     ]
+    },
+    {
+     "file": "chassis_vis9.stl",
+     "rgba": [
+      0.95,
+      0.45,
+      0.1,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [
+    {
+     "file": "col_000.stl",
+     "part": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube"
+    },
+    {
+     "file": "col_001.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_002.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_003.stl",
+     "part": "am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long"
+    },
+    {
+     "file": "col_004.stl",
+     "part": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long"
+    },
+    {
+     "file": "col_005.stl",
+     "part": "am-3104c NeveRest Hex Bare Motor"
+    },
+    {
+     "file": "col_006.stl",
+     "part": "NeveRest Hex 2 Stage Ring Gear"
+    },
+    {
+     "file": "col_007.stl",
+     "part": "NeveRest Hex Output Block"
+    },
+    {
+     "file": "col_008.stl",
+     "part": "NeveRest Hex Shaft 375H 1IN Long"
+    },
+    {
+     "file": "col_009.stl",
+     "part": "am-3104c_plate NeveRest Hex Motor Plate"
+    },
+    {
+     "file": "col_010.stl",
+     "part": "am-5017 RoBits 80T or 100T Motor Mount"
+    },
+    {
+     "file": "col_011.stl",
+     "part": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube"
+    },
+    {
+     "file": "col_012.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_013.stl",
+     "part": "am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long"
+    },
+    {
+     "file": "col_014.stl",
+     "part": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long"
+    },
+    {
+     "file": "col_015.stl",
+     "part": "am-3104c NeveRest Hex Bare Motor"
+    },
+    {
+     "file": "col_016.stl",
+     "part": "NeveRest Hex 2 Stage Ring Gear"
+    },
+    {
+     "file": "col_017.stl",
+     "part": "NeveRest Hex Output Block"
+    },
+    {
+     "file": "col_018.stl",
+     "part": "NeveRest Hex Shaft 375H 1IN Long"
+    },
+    {
+     "file": "col_019.stl",
+     "part": "am-3104c_plate NeveRest Hex Motor Plate"
+    },
+    {
+     "file": "col_020.stl",
+     "part": "am-5017 RoBits 80T or 100T Motor Mount"
+    },
+    {
+     "file": "col_021.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_022.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_023.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_024.stl",
+     "part": "AndyMark Programmable Servo Middle Case"
+    },
+    {
+     "file": "col_025.stl",
+     "part": "AndyMark Programmable Servo Bottom Case"
+    },
+    {
+     "file": "col_026.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_027.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_028.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_029.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_030.stl",
+     "part": "AndyMark Programmable Servo Top Case"
+    },
+    {
+     "file": "col_031.stl",
+     "part": "am-5001-0600 RoBits 0.5x0.5x6.0 Tube"
+    },
+    {
+     "file": "col_032.stl",
+     "part": "am-5001-0200 RoBits 0.5x0.5x2.0 Tube"
+    },
+    {
+     "file": "col_033.stl",
+     "part": "am-5006_2x4 RoBits 2x4 Plate"
+    },
+    {
+     "file": "col_034.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_035.stl",
+     "part": "am-4964 Intake Back Stop 6.0x4.0"
+    },
+    {
+     "file": "col_036.stl",
+     "part": "am-5011_1x16 RoBits 1x16 Beam"
+    },
+    {
+     "file": "col_037.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_038.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_039.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_040.stl",
+     "part": "am-5006_2x4 RoBits 2x4 Plate"
+    },
+    {
+     "file": "col_041.stl",
+     "part": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube"
+    },
+    {
+     "file": "col_042.stl",
+     "part": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube"
+    },
+    {
+     "file": "col_043.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_044.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_045.stl",
+     "part": "am-5006_4x8 RoBits 4x8 Plate"
+    },
+    {
+     "file": "col_046.stl",
+     "part": "am-5006_4x8 RoBits 4x8 Plate"
+    },
+    {
+     "file": "col_047.stl",
+     "part": "am-5005_3x3 RoBits 3x3 Corner Gusset"
+    },
+    {
+     "file": "col_048.stl",
+     "part": "am-5011_1x8 RoBits 1x8 Beam"
+    },
+    {
+     "file": "col_049.stl",
+     "part": "am-4964 Hopper Floor 9.0x3.0"
+    },
+    {
+     "file": "col_050.stl",
+     "part": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_051.stl",
+     "part": "am-5005_5x5 RoBits 5x5 Corner Gusset"
+    },
+    {
+     "file": "col_052.stl",
+     "part": "am-5005_5x5 RoBits 5x5 Corner Gusset"
+    },
+    {
+     "file": "col_053.stl",
+     "part": "am-5290 AndyMark Flat Pack Battery"
+    },
+    {
+     "file": "col_054.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_055.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_056.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_057.stl",
+     "part": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube"
+    },
+    {
+     "file": "col_058.stl",
+     "part": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube"
+    },
+    {
+     "file": "col_059.stl",
+     "part": "am-5017 RoBits 80T or 100T Motor Mount"
+    },
+    {
+     "file": "col_060.stl",
+     "part": "am-3104c NeveRest Hex Bare Motor"
+    },
+    {
+     "file": "col_061.stl",
+     "part": "NeveRest Hex 3 Stage Ring Gear"
+    },
+    {
+     "file": "col_062.stl",
+     "part": "NeveRest Hex Output Block"
+    },
+    {
+     "file": "col_063.stl",
+     "part": "NeveRest Hex Shaft 375H 1IN Long"
+    },
+    {
+     "file": "col_064.stl",
+     "part": "am-3104c_plate NeveRest Hex Motor Plate"
+    },
+    {
+     "file": "col_065.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_066.stl",
+     "part": "am-5003-0600 RoBits 0.375 in. Hex Shaft 6 in. Long"
+    },
+    {
+     "file": "col_067.stl",
+     "part": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear"
+    },
+    {
+     "file": "col_068.stl",
+     "part": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_069.stl",
+     "part": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_070.stl",
+     "part": "am-5001-1200 RoBits 0.5x0.5x12.0 Tube"
+    },
+    {
+     "file": "col_071.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_072.stl",
+     "part": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube"
+    },
+    {
+     "file": "col_073.stl",
+     "part": "am-5001-1200 RoBits 0.5x0.5x12.0 Tube"
+    },
+    {
+     "file": "col_074.stl",
+     "part": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube"
+    },
+    {
+     "file": "col_075.stl",
+     "part": "am-5011_1x12 RoBits 1x12 Beam"
+    },
+    {
+     "file": "col_076.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_077.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_078.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_079.stl",
+     "part": "am-5001-1400 RoBits 0.5x0.5x14.0 Tube"
+    },
+    {
+     "file": "col_080.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_081.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_082.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_083.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_084.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_085.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_086.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_087.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_088.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_089.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_090.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_091.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_092.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_093.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_094.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_095.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_096.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_097.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_098.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_099.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_100.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_101.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_102.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_103.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_104.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_105.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_106.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_107.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_108.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_109.stl",
+     "part": "am-4964 Launcher Hood 14.5x4.0"
+    },
+    {
+     "file": "col_110.stl",
+     "part": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long"
+    },
+    {
+     "file": "col_111.stl",
+     "part": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_112.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_113.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_114.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_115.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_116.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_117.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_118.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_119.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_120.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_121.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_122.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_123.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_124.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_125.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_126.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_127.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_128.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_129.stl",
+     "part": "am-4964 Launcher Guard 15.5x2.0"
+    },
+    {
+     "file": "col_130.stl",
+     "part": "am-5011_1x8 RoBits 1x8 Beam"
+    },
+    {
+     "file": "col_131.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_132.stl",
+     "part": "am-5004_2x3 RoBits 2x3 L Gusset"
+    },
+    {
+     "file": "col_133.stl",
+     "part": "am-4964 Launcher Outer Wall 9.5x3.0"
+    },
+    {
+     "file": "col_134.stl",
+     "part": "am-4964 Launcher Inner Wall 6.0x2.0"
+    },
+    {
+     "file": "col_135.stl",
+     "part": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Sta"
+    },
+    {
+     "file": "col_136.stl",
+     "part": "AndyMark Programmable Servo Middle Case"
+    },
+    {
+     "file": "col_137.stl",
+     "part": "AndyMark Programmable Servo Bottom Case"
+    },
+    {
+     "file": "col_138.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_139.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_140.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_141.stl",
+     "part": "M20X30_1"
+    },
+    {
+     "file": "col_142.stl",
+     "part": "AndyMark Programmable Servo Top Case"
+    },
+    {
+     "file": "col_143.stl",
+     "part": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube"
+    },
+    {
+     "file": "col_144.stl",
+     "part": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube"
+    },
+    {
+     "file": "col_145.stl",
+     "part": "ip-4957-0100 5mm Hex To 375H Adapter"
+    },
+    {
+     "file": "col_146.stl",
+     "part": "am-3571_green 2IN Compliant Wheel (375Hex) Trimmed"
+    },
+    {
+     "file": "col_147.stl",
+     "part": "am-3571_green 2IN Compliant Wheel (375Hex) Trimmed"
+    },
+    {
+     "file": "col_148.stl",
+     "part": "REV-31-1595 REV Control Hub"
+    }
+   ],
+   "bmin": [
+    -0.20179408555546857,
+    -0.20942448117067555,
+    0.007871275127110819
+   ],
+   "bmax": [
+    0.22695791355546854,
+    0.2398799918266697,
+    0.4444972754306177
+   ],
+   "nparts": 458
+  },
+  "wheel_left_back": {
+   "mass": 0.140493714823607,
+   "com": [
+    -0.13343572319526775,
+    0.16229749378449998,
+    0.03816369851294528
+   ],
+   "inertia": [
+    [
+     6.375556734174731e-05,
+     3.408346923131259e-09,
+     -7.7891289315568e-11
+    ],
+    [
+     3.408346923131259e-09,
+     0.0001118037379145966,
+     6.995405987827317e-09
+    ],
+    [
+     -7.7891289315568e-11,
+     6.995405987827317e-09,
+     6.376719738773805e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_left_back_vis0.stl",
+     "rgba": [
+      0.07,
+      0.07,
+      0.08,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_back_vis1.stl",
+     "rgba": [
+      0.35,
+      0.36,
+      0.4,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.17150056059873742,
+    0.15250399302266504,
+    6.880245698676068e-05
+   ],
+   "bmax": [
+    -0.09543561140126267,
+    0.17790399271570112,
+    0.07612574954865775
+   ],
+   "nparts": 2
+  },
+  "wheel_left_front": {
+   "mass": 0.07580749309548562,
+   "com": [
+    0.1332415414677845,
+    0.15162376047722603,
+    0.03809661162227482
+   ],
+   "inertia": [
+    [
+     3.242403368733197e-05,
+     8.162303156706448e-09,
+     9.056372643782419e-11
+    ],
+    [
+     8.162303156706448e-09,
+     6.049939871082095e-05,
+     -6.1860734374420866e-09
+    ],
+    [
+     9.056372643782419e-11,
+     -6.1860734374420866e-09,
+     3.189651972197695e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_left_front_vis0.stl",
+     "rgba": [
+      0.22,
+      0.22,
+      0.24,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_front_vis1.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_front_vis2.stl",
+     "rgba": [
+      0.35,
+      0.36,
+      0.4,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_left_front_vis3.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.09514930468048458,
+    0.139803992076741,
+    0.001211094260346518
+   ],
+   "bmax": [
+    0.17131452231951538,
+    0.1619182438937588,
+    0.07498345774529801
+   ],
+   "nparts": 27
+  },
+  "wheel_right_back": {
+   "mass": 0.14049371472822586,
+   "com": [
+    -0.13350149229531977,
+    -0.16208950878445325,
+    0.03803137213032204
+   ],
+   "inertia": [
+    [
+     6.334499255893333e-05,
+     3.5182440067861625e-09,
+     -7.977498043511735e-11
+    ],
+    [
+     3.5182440067861625e-09,
+     0.00011157852226102573,
+     6.940784730194538e-09
+    ],
+    [
+     -7.977498043511735e-11,
+     6.940784730194538e-09,
+     6.395255650632811e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_right_back_vis0.stl",
+     "rgba": [
+      0.07,
+      0.07,
+      0.08,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_back_vis1.stl",
+     "rgba": [
+      0.35,
+      0.36,
+      0.4,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.17156355292642156,
+    -0.1776960077157011,
+    0.00020872435827204439
+   ],
+   "bmax": [
+    -0.09537261907357852,
+    -0.15229600802266502,
+    0.07598582764737247
+   ],
+   "nparts": 2
+  },
+  "wheel_right_front": {
+   "mass": 0.07580749303812213,
+   "com": [
+    0.1332406598211353,
+    -0.15141577647625987,
+    0.03809319675524186
+   ],
+   "inertia": [
+    [
+     3.1982546655379105e-05,
+     -1.0136801231589645e-08,
+     -1.2378592622205396e-11
+    ],
+    [
+     -1.0136801231589645e-08,
+     6.059518153694538e-05,
+     -1.4614553042248082e-09
+    ],
+    [
+     -1.2378592622205396e-11,
+     -1.4614553042248082e-09,
+     3.243378957767981e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "wheel_right_front_vis0.stl",
+     "rgba": [
+      0.22,
+      0.22,
+      0.24,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_front_vis1.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_front_vis2.stl",
+     "rgba": [
+      0.35,
+      0.36,
+      0.4,
+      1.0
+     ]
+    },
+    {
+     "file": "wheel_right_front_vis3.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.0961903844665466,
+    -0.16171025989375876,
+    0.0
+   ],
+   "bmax": [
+    0.1702734425334534,
+    -0.13959600807674097,
+    0.07619455300564452
+   ],
+   "nparts": 27
+  },
+  "intake_low": {
+   "mass": 0.36605167590384347,
+   "com": [
+    0.20278985161754057,
+    -0.005736814316633206,
+    0.0832363533394842
+   ],
+   "inertia": [
+    [
+     0.0022411590660939987,
+     3.440047281001724e-06,
+     1.5659358263866562e-06
+    ],
+    [
+     3.440047281001724e-06,
+     0.000151515809885943,
+     -4.449701208026795e-05
+    ],
+    [
+     1.5659358263866562e-06,
+     -4.449701208026795e-05,
+     0.0022224696833612902
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "intake_low_vis0.stl",
+     "rgba": [
+      0.07,
+      0.07,
+      0.08,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_low_vis1.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_low_vis2.stl",
+     "rgba": [
+      0.6,
+      0.62,
+      0.66,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_low_vis3.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.17007361979422525,
+    -0.122034094,
+    0.039608078410216956
+   ],
+   "bmax": [
+    0.2360902082057747,
+    0.11461516599999999,
+    0.17057784726363667
+   ],
+   "nparts": 57
+  },
+  "intake_high": {
+   "mass": 0.38860025850158747,
+   "com": [
+    0.1904130065254583,
+    0.002454756989629638,
+    0.15879178723738038
+   ],
+   "inertia": [
+    [
+     0.002292565855108696,
+     8.726981913485922e-07,
+     -5.18455449348346e-10
+    ],
+    [
+     8.726981913485922e-07,
+     0.0001848865787936981,
+     -4.877979699954005e-07
+    ],
+    [
+     -5.18455449348346e-10,
+     -4.877979699954005e-07,
+     0.00229231923578141
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "intake_high_vis0.stl",
+     "rgba": [
+      0.07,
+      0.07,
+      0.08,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_high_vis1.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_high_vis2.stl",
+     "rgba": [
+      0.6,
+      0.62,
+      0.66,
+      1.0
+     ]
+    },
+    {
+     "file": "intake_high_vis3.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    0.1510404301417472,
+    -0.12054601610623167,
+    0.11940579214456948
+   ],
+   "bmax": [
+    0.22972339785825277,
+    0.13345399200000002,
+    0.19808875986107505
+   ],
+   "nparts": 49
+  },
+  "winder": {
+   "mass": 0.044000596331181016,
+   "com": [
+    0.02521912342702046,
+    0.1640289856294978,
+    0.21678981497124625
+   ],
+   "inertia": [
+    [
+     2.1723735541213676e-05,
+     -4.731066193289052e-06,
+     1.2134650424539482e-06
+    ],
+    [
+     -4.731066193289052e-06,
+     1.610572272744893e-05,
+     1.0387709188361571e-06
+    ],
+    [
+     1.2134650424539482e-06,
+     1.0387709188361571e-06,
+     3.509642658226228e-05
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "winder_vis0.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "winder_vis1.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.012810309787030794,
+    0.127103992076741,
+    0.20637460905293192
+   ],
+   "bmax": [
+    0.050674137787030754,
+    0.19060399233330916,
+    0.2367000683235356
+   ],
+   "nparts": 14
+  },
+  "catapult_arm": {
+   "mass": 0.1293429323831045,
+   "com": [
+    -0.05260826455564125,
+    0.15844257417061552,
+    0.26972830155910504
+   ],
+   "inertia": [
+    [
+     0.00011042393175454827,
+     -1.097221783665508e-06,
+     7.668844262804107e-05
+    ],
+    [
+     -1.097221783665508e-06,
+     0.00022439625834287747,
+     9.77891217091519e-07
+    ],
+    [
+     7.668844262804107e-05,
+     9.77891217091519e-07,
+     0.00017320529772997103
+    ]
+   ],
+   "visuals": [
+    {
+     "file": "catapult_arm_vis0.stl",
+     "rgba": [
+      0.28,
+      0.28,
+      0.3,
+      1.0
+     ]
+    },
+    {
+     "file": "catapult_arm_vis1.stl",
+     "rgba": [
+      0.78,
+      0.79,
+      0.82,
+      1.0
+     ]
+    }
+   ],
+   "hulls": [],
+   "bmin": [
+    -0.11621805409371777,
+    0.13345399112428857,
+    0.20638930733050792
+   ],
+   "bmax": [
+    0.028439186191168253,
+    0.1969539926045103,
+    0.3162964800941521
+   ],
+   "nparts": 23
+  }
+ },
+ "wheels": {
+  "wheel_left_back": {
+   "center": [
+    -0.13346808600000004,
+    0.16520399286918308,
+    0.038097276002822256
+   ],
+   "radius": 0.038028473545835495,
+   "kind": "traction",
+   "width": 0.025
+  },
+  "wheel_left_front": {
+   "center": [
+    0.13323191349999997,
+    0.1508611179852499,
+    0.03809727600282226
+   ],
+   "radius": 0.036886181742475745,
+   "kind": "omni",
+   "width": 0.022114251817017816
+  },
+  "wheel_right_back": {
+   "center": [
+    -0.13346808600000004,
+    -0.16499600786918306,
+    0.038097276002822256
+   ],
+   "radius": 0.03788855164455021,
+   "kind": "traction",
+   "width": 0.025
+  },
+  "wheel_right_front": {
+   "center": [
+    0.1332319135,
+    -0.15065313398524988,
+    0.03809727650282226
+   ],
+   "radius": 0.03809727650282226,
+   "kind": "omni",
+   "width": 0.022114251817017788
+  }
+ },
+ "mechanisms": {
+  "winder": {
+   "pos": [
+    0.01849999999999996,
+    0.15885399220502508,
+    0.216
+   ],
+   "axis": "y",
+   "role": "winder"
+  },
+  "catapult_arm": {
+   "pos": [
+    0.01849999999999996,
+    0.16520399186439944,
+    0.216
+   ],
+   "axis": "y",
+   "role": "arm"
+  },
+  "intake_low": {
+   "pos": [
+    0.2035,
+    -0.0037094640000000026,
+    0.082
+   ],
+   "axis": "y",
+   "role": "intake"
+  },
+  "intake_high": {
+   "pos": [
+    0.19049999999999997,
+    0.0064539879468841765,
+    0.159
+   ],
+   "axis": "y",
+   "role": "intake"
+  }
+ },
+ "intake_zone": {
+  "pos": [
+   0.2515,
+   0.0,
+   0.055
+  ],
+  "size": [
+   0.07,
+   0.085,
+   0.06
+  ]
+ },
+ "eject": [
+  0.3115,
+  0.0,
+  0.05
+ ],
+ "launch_exit": [
+  0.12549999999999997,
+  0.15200000000000002,
+  0.303
+ ],
+ "footprint": {
+  "lo": [
+   -0.20179408555546857,
+   -0.20942448117067555
+  ],
+  "hi": [
+   0.2360902082057747,
+   0.2398799918266697
+  ]
+ },
+ "slots": [
+  [
+   0.05149999999999999,
+   0.15200000000000002,
+   0.09252326148265388
+  ],
+  [
+   0.06949999999999998,
+   0.08200000000000002,
+   0.13024229104105603
+  ],
+  [
+   0.06949999999999998,
+   0.010000000000000009,
+   0.15010703969087683
+  ],
+  [
+   0.06949999999999998,
+   -0.062,
+   0.16997178834069762
+  ]
+ ]
+}

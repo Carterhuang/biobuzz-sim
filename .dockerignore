@@ -1,0 +1,10 @@
+.venv
+cad
+media
+tests
+tools
+**/__pycache__
+sim/_world.xml
+sim/_piece_check.xml
+cad_src
+sim/_world_*.xml

@@ -1,0 +1,984 @@
+{
+ "pivot_z": 1.11633,
+ "hives": {
+  "red": {
+   "pivot": [
+    -0.32384999999999997,
+    0,
+    1.11633
+   ],
+   "tilt0_deg": -30.0,
+   "mass": 5.9833164291993635,
+   "cad_com": [
+    1.9135165383487762e-17,
+    -0.00032606730115065523,
+    0.09062593479635407
+   ],
+   "com_note": "COM moved to the pivot (unmodelled ballast)",
+   "cells": {
+    "-1": {
+     "lo": [
+      -0.2589999999999999,
+      -0.550084,
+      -0.040000000000000084
+     ],
+     "hi": [
+      0.259,
+      -0.23426799999999984,
+      0.32481325248431
+     ],
+     "mouth": [
+      0.0,
+      -0.550084,
+      0.14240662624215494
+     ]
+    },
+    "1": {
+     "lo": [
+      -0.2589999999999999,
+      0.23426800000000003,
+      -0.04000000000000014
+     ],
+     "hi": [
+      0.259,
+      0.550084,
+      0.32481325248431
+     ],
+     "mouth": [
+      0.0,
+      0.550084,
+      0.14240662624215492
+     ]
+    }
+   }
+  },
+  "blue": {
+   "pivot": [
+    0.32384999999999997,
+    0,
+    1.11633
+   ],
+   "tilt0_deg": 30.0,
+   "mass": 5.9833164291993635,
+   "cad_com": [
+    -7.53809545410124e-18,
+    -0.0003260673011508553,
+    0.09062593479635409
+   ],
+   "com_note": "COM moved to the pivot (unmodelled ballast)",
+   "cells": {
+    "-1": {
+     "lo": [
+      -0.259,
+      -0.550084,
+      -0.04000000000000014
+     ],
+     "hi": [
+      0.2589999999999999,
+      -0.23426800000000003,
+      0.32481325248431
+     ],
+     "mouth": [
+      0.0,
+      -0.550084,
+      0.14240662624215492
+     ]
+    },
+    "1": {
+     "lo": [
+      -0.259,
+      0.23426799999999984,
+      -0.040000000000000084
+     ],
+     "hi": [
+      0.2589999999999999,
+      0.550084,
+      0.32481325248431
+     ],
+     "mouth": [
+      0.0,
+      0.550084,
+      0.14240662624215494
+     ]
+    }
+   }
+  }
+ },
+ "flowers": {
+  "1": {
+   "bottom": {
+    "center": [
+     -1.7638,
+     -0.6096,
+     0.005461
+    ],
+    "r_in": 0.0362
+   },
+   "middle": {
+    "center": [
+     -1.7638,
+     -0.6096,
+     0.09617
+    ],
+    "r_in": 0.05040709219858156
+   },
+   "top": {
+    "center": [
+     -1.7638,
+     -0.6096,
+     0.5401
+    ],
+    "r_in": 0.05039290780141844
+   }
+  },
+  "2": {
+   "bottom": {
+    "center": [
+     -0.6096,
+     1.7638,
+     0.005461
+    ],
+    "r_in": 0.0362
+   },
+   "middle": {
+    "center": [
+     -0.6096,
+     1.7638,
+     0.09617
+    ],
+    "r_in": 0.05040709219858156
+   },
+   "top": {
+    "center": [
+     -0.6096,
+     1.7638,
+     0.5401
+    ],
+    "r_in": 0.05039290780141844
+   }
+  },
+  "3": {
+   "bottom": {
+    "center": [
+     1.7638,
+     0.6096,
+     0.005461
+    ],
+    "r_in": 0.0362
+   },
+   "middle": {
+    "center": [
+     1.7638,
+     0.6096,
+     0.09617
+    ],
+    "r_in": 0.05040709219858156
+   },
+   "top": {
+    "center": [
+     1.7638,
+     0.6096,
+     0.5401
+    ],
+    "r_in": 0.05039290780141844
+   }
+  },
+  "4": {
+   "bottom": {
+    "center": [
+     0.6096,
+     -1.7638,
+     0.005461
+    ],
+    "r_in": 0.0362
+   },
+   "middle": {
+    "center": [
+     0.6096,
+     -1.7638,
+     0.09617
+    ],
+    "r_in": 0.05040709219858156
+   },
+   "top": {
+    "center": [
+     0.6096,
+     -1.7638,
+     0.5401
+    ],
+    "r_in": 0.05039290780141844
+   }
+  }
+ },
+ "zones": {
+  "red_loading_tapes": [
+   {
+    "center": [
+     -1.6890999999999998,
+     0.635,
+     0.0004
+    ],
+    "size": [
+     0.2794,
+     0.0254,
+     0.0007
+    ]
+   },
+   {
+    "center": [
+     -1.6890999999999998,
+     1.1938,
+     0.0004
+    ],
+    "size": [
+     0.2794,
+     0.0254,
+     0.0007
+    ]
+   },
+   {
+    "center": [
+     -1.5621,
+     0.9144,
+     0.0004
+    ],
+    "size": [
+     0.0254,
+     0.5842,
+     0.0007
+    ]
+   }
+  ],
+  "red_garden": {
+   "center": [
+    -1.5366999999999997,
+    -1.8034,
+    0.0004
+   ],
+   "size": [
+    0.5842,
+    0.0508,
+    0.0007
+   ]
+  },
+  "blue_loading_tapes": [
+   {
+    "center": [
+     1.6890999999999998,
+     -1.1938,
+     0.0004
+    ],
+    "size": [
+     0.2794,
+     0.0254,
+     0.0007
+    ]
+   },
+   {
+    "center": [
+     1.6890999999999998,
+     -0.635,
+     0.0004
+    ],
+    "size": [
+     0.2794,
+     0.0254,
+     0.0007
+    ]
+   },
+   {
+    "center": [
+     1.5621,
+     -0.9144,
+     0.0004
+    ],
+    "size": [
+     0.0254,
+     0.5842,
+     0.0007
+    ]
+   }
+  ],
+  "blue_garden": {
+   "center": [
+    1.5366999999999997,
+    1.8034,
+    0.0004
+   ],
+   "size": [
+    0.5842,
+    0.0508,
+    0.0007
+   ]
+  }
+ },
+ "pieces": [
+  {
+   "name": "red_garden_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.76878,
+    -1.78516,
+    0.03556
+   ],
+   "source": "red garden pollen 1"
+  },
+  {
+   "name": "red_garden_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.68678,
+    -1.78516,
+    0.03556
+   ],
+   "source": "red garden pollen 2"
+  },
+  {
+   "name": "red_garden_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.60478,
+    -1.78516,
+    0.03556
+   ],
+   "source": "red garden pollen 3"
+  },
+  {
+   "name": "red_garden_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.52278,
+    -1.78516,
+    0.03556
+   ],
+   "source": "red garden pollen 4"
+  },
+  {
+   "name": "red_staged_preload_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    0.66548,
+    0.03556
+   ],
+   "source": "red staged preload 1"
+  },
+  {
+   "name": "red_staged_preload_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    0.7366,
+    0.03556
+   ],
+   "source": "red staged preload 2"
+  },
+  {
+   "name": "red_staged_preload_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    0.80772,
+    0.03556
+   ],
+   "source": "red staged preload 3"
+  },
+  {
+   "name": "red_staged_preload_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    0.87884,
+    0.03556
+   ],
+   "source": "red staged preload 4"
+  },
+  {
+   "name": "red_staged_preload_5",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    0.94996,
+    0.03556
+   ],
+   "source": "red staged preload 5"
+  },
+  {
+   "name": "red_staged_preload_6",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    1.02108,
+    0.03556
+   ],
+   "source": "red staged preload 6"
+  },
+  {
+   "name": "red_staged_preload_7",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    1.0922,
+    0.03556
+   ],
+   "source": "red staged preload 7"
+  },
+  {
+   "name": "red_staged_preload_8",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.78878,
+    1.16332,
+    0.03556
+   ],
+   "source": "red staged preload 8"
+  },
+  {
+   "name": "red_reserve_nectar_1",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -2.03678,
+    -0.096,
+    0.05572
+   ],
+   "source": "red reserve nectar 1"
+  },
+  {
+   "name": "red_reserve_nectar_2",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -1.94078,
+    -0.096,
+    0.05572
+   ],
+   "source": "red reserve nectar 2"
+  },
+  {
+   "name": "red_reserve_nectar_3",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -2.03678,
+    0.0,
+    0.05572
+   ],
+   "source": "red reserve nectar 3"
+  },
+  {
+   "name": "red_reserve_nectar_4",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -1.94078,
+    0.0,
+    0.05572
+   ],
+   "source": "red reserve nectar 4"
+  },
+  {
+   "name": "red_reserve_nectar_5",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -2.03678,
+    0.096,
+    0.05572
+   ],
+   "source": "red reserve nectar 5"
+  },
+  {
+   "name": "blue_garden_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.76882,
+    1.78516,
+    0.03556
+   ],
+   "source": "blue garden pollen 1"
+  },
+  {
+   "name": "blue_garden_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.68682,
+    1.78516,
+    0.03556
+   ],
+   "source": "blue garden pollen 2"
+  },
+  {
+   "name": "blue_garden_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.60482,
+    1.78516,
+    0.03556
+   ],
+   "source": "blue garden pollen 3"
+  },
+  {
+   "name": "blue_garden_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.52282,
+    1.78516,
+    0.03556
+   ],
+   "source": "blue garden pollen 4"
+  },
+  {
+   "name": "blue_staged_preload_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -1.16332,
+    0.03556
+   ],
+   "source": "blue staged preload 1"
+  },
+  {
+   "name": "blue_staged_preload_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -1.0922,
+    0.03556
+   ],
+   "source": "blue staged preload 2"
+  },
+  {
+   "name": "blue_staged_preload_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -1.02108,
+    0.03556
+   ],
+   "source": "blue staged preload 3"
+  },
+  {
+   "name": "blue_staged_preload_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -0.94996,
+    0.03556
+   ],
+   "source": "blue staged preload 4"
+  },
+  {
+   "name": "blue_staged_preload_5",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -0.87884,
+    0.03556
+   ],
+   "source": "blue staged preload 5"
+  },
+  {
+   "name": "blue_staged_preload_6",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -0.80772,
+    0.03556
+   ],
+   "source": "blue staged preload 6"
+  },
+  {
+   "name": "blue_staged_preload_7",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -0.7366,
+    0.03556
+   ],
+   "source": "blue staged preload 7"
+  },
+  {
+   "name": "blue_staged_preload_8",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.78882,
+    -0.66548,
+    0.03556
+   ],
+   "source": "blue staged preload 8"
+  },
+  {
+   "name": "blue_reserve_nectar_1",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    1.94082,
+    -0.096,
+    0.05572
+   ],
+   "source": "blue reserve nectar 1"
+  },
+  {
+   "name": "blue_reserve_nectar_2",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    2.03682,
+    -0.096,
+    0.05572
+   ],
+   "source": "blue reserve nectar 2"
+  },
+  {
+   "name": "blue_reserve_nectar_3",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    1.94082,
+    0.0,
+    0.05572
+   ],
+   "source": "blue reserve nectar 3"
+  },
+  {
+   "name": "blue_reserve_nectar_4",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    2.03682,
+    0.0,
+    0.05572
+   ],
+   "source": "blue reserve nectar 4"
+  },
+  {
+   "name": "blue_reserve_nectar_5",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    1.94082,
+    0.096,
+    0.05572
+   ],
+   "source": "blue reserve nectar 5"
+  },
+  {
+   "name": "Flower_1_initial_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.7638,
+    -0.61562,
+    0.03556
+   ],
+   "source": "Flower 1 initial pollen 1"
+  },
+  {
+   "name": "Flower_1_initial_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.7638,
+    -0.60362,
+    0.10566
+   ],
+   "source": "Flower 1 initial pollen 2"
+  },
+  {
+   "name": "Flower_1_initial_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.7638,
+    -0.61562,
+    0.17576
+   ],
+   "source": "Flower 1 initial pollen 3"
+  },
+  {
+   "name": "Flower_1_initial_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -1.7638,
+    -0.60362,
+    0.24586
+   ],
+   "source": "Flower 1 initial pollen 4"
+  },
+  {
+   "name": "Flower_2_initial_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -0.60358,
+    1.7638,
+    0.03556
+   ],
+   "source": "Flower 2 initial pollen 1"
+  },
+  {
+   "name": "Flower_2_initial_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -0.61558,
+    1.7638,
+    0.10566
+   ],
+   "source": "Flower 2 initial pollen 2"
+  },
+  {
+   "name": "Flower_2_initial_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -0.60358,
+    1.7638,
+    0.17576
+   ],
+   "source": "Flower 2 initial pollen 3"
+  },
+  {
+   "name": "Flower_2_initial_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    -0.61558,
+    1.7638,
+    0.24586
+   ],
+   "source": "Flower 2 initial pollen 4"
+  },
+  {
+   "name": "Flower_3_initial_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.7638,
+    0.61562,
+    0.03556
+   ],
+   "source": "Flower 3 initial pollen 1"
+  },
+  {
+   "name": "Flower_3_initial_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.7638,
+    0.60362,
+    0.10566
+   ],
+   "source": "Flower 3 initial pollen 2"
+  },
+  {
+   "name": "Flower_3_initial_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.7638,
+    0.61562,
+    0.17576
+   ],
+   "source": "Flower 3 initial pollen 3"
+  },
+  {
+   "name": "Flower_3_initial_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    1.7638,
+    0.60362,
+    0.24586
+   ],
+   "source": "Flower 3 initial pollen 4"
+  },
+  {
+   "name": "Flower_4_initial_pollen_1",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    0.60358,
+    -1.7638,
+    0.03556
+   ],
+   "source": "Flower 4 initial pollen 1"
+  },
+  {
+   "name": "Flower_4_initial_pollen_2",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    0.61558,
+    -1.7638,
+    0.10566
+   ],
+   "source": "Flower 4 initial pollen 2"
+  },
+  {
+   "name": "Flower_4_initial_pollen_3",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    0.60358,
+    -1.7638,
+    0.17576
+   ],
+   "source": "Flower 4 initial pollen 3"
+  },
+  {
+   "name": "Flower_4_initial_pollen_4",
+   "kind": "pollen",
+   "color": "yellow",
+   "pos": [
+    0.61558,
+    -1.7638,
+    0.24586
+   ],
+   "source": "Flower 4 initial pollen 4"
+  },
+  {
+   "name": "red_cell_-1_initial_nectar_1",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -0.42183,
+    -0.26083,
+    1.28309
+   ],
+   "source": "red cell -1 initial nectar 1"
+  },
+  {
+   "name": "red_cell_-1_initial_nectar_2",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -0.32383,
+    -0.26083,
+    1.28309
+   ],
+   "source": "red cell -1 initial nectar 2"
+  },
+  {
+   "name": "red_cell_-1_initial_nectar_3",
+   "kind": "nectar",
+   "color": "red",
+   "pos": [
+    -0.22583,
+    -0.26083,
+    1.28309
+   ],
+   "source": "red cell -1 initial nectar 3"
+  },
+  {
+   "name": "blue_cell_1_initial_nectar_1",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    0.22587,
+    0.26083,
+    1.28309
+   ],
+   "source": "blue cell 1 initial nectar 1"
+  },
+  {
+   "name": "blue_cell_1_initial_nectar_2",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    0.32387,
+    0.26083,
+    1.28309
+   ],
+   "source": "blue cell 1 initial nectar 2"
+  },
+  {
+   "name": "blue_cell_1_initial_nectar_3",
+   "kind": "nectar",
+   "color": "blue",
+   "pos": [
+    0.42187,
+    0.26083,
+    1.28309
+   ],
+   "source": "blue cell 1 initial nectar 3"
+  }
+ ],
+ "pollen": {
+  "radius": 0.035559999999999994,
+  "mass": 0.012433612799999995
+ },
+ "nectar": {
+  "radius": 0.04572,
+  "mass": 0.026425958399999998
+ },
+ "field_half": 1.8288,
+ "corrections": [
+  {
+   "piece": "red_garden_pollen_1",
+   "into": "Wall_3_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "red_garden_pollen_2",
+   "into": "Wall_3_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "red_garden_pollen_3",
+   "into": "Wall_3_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "red_garden_pollen_4",
+   "into": "Wall_3_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "blue_garden_pollen_1",
+   "into": "Wall_1_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "blue_garden_pollen_2",
+   "into": "Wall_1_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "blue_garden_pollen_3",
+   "into": "Wall_1_panel_6",
+   "moved_m": 0.0183
+  },
+  {
+   "piece": "blue_garden_pollen_4",
+   "into": "Wall_1_panel_6",
+   "moved_m": 0.0183
+  }
+ ]
+}

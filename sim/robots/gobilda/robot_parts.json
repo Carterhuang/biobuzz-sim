@@ -1,0 +1,5078 @@
+[
+ {
+  "name": "1120-0015-0384",
+  "path": "3200-2627-0003/1120-0015-0384",
+  "link": "chassis",
+  "mass": 0.25341
+ },
+ {
+  "name": "1120-0015-0384",
+  "path": "3200-2627-0003/1120-0015-0384",
+  "link": "chassis",
+  "mass": 0.25341
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1121-0010-0264",
+  "path": "3200-2627-0003/1121-0010-0264",
+  "link": "chassis",
+  "mass": 0.08998
+ },
+ {
+  "name": "1121-0010-0264",
+  "path": "3200-2627-0003/1121-0010-0264",
+  "link": "chassis",
+  "mass": 0.08998
+ },
+ {
+  "name": "1616-0016-0002",
+  "path": "3200-2627-0003/1616-0016-0002",
+  "link": "chassis",
+  "mass": 0.00508
+ },
+ {
+  "name": "1616-0016-0002",
+  "path": "3200-2627-0003/1616-0016-0002",
+  "link": "chassis",
+  "mass": 0.00508
+ },
+ {
+  "name": "1616-0016-0002",
+  "path": "3200-2627-0003/1616-0016-0002",
+  "link": "chassis",
+  "mass": 0.00508
+ },
+ {
+  "name": "1616-0016-0002",
+  "path": "3200-2627-0003/1616-0016-0002",
+  "link": "chassis",
+  "mass": 0.00508
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1310-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.0164
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1310-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.0164
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1310-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.0164
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1310-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.0164
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2807-0811-0500",
+  "path": "3200-2627-0003/2807-0811-0500",
+  "link": "chassis",
+  "mass": 0.00017
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1309-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00952
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1309-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00952
+ },
+ {
+  "name": "5103 Gearbox Base",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Base",
+  "link": "chassis",
+  "mass": 0.00554
+ },
+ {
+  "name": "5103 Gearbox Barrel (simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel (simple)",
+  "link": "chassis",
+  "mass": 0.08
+ },
+ {
+  "name": "5103 Gearbox Face",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Face",
+  "link": "chassis",
+  "mass": 0.01796
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Shaft (Simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Shaft (Simple)",
+  "link": "chassis",
+  "mass": 0.01464
+ },
+ {
+  "name": "5103 Gearbox Snap Ring",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Snap Ring",
+  "link": "chassis",
+  "mass": 0.00012
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5000-0002-0001 body",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 body",
+  "link": "chassis",
+  "mass": 0.2
+ },
+ {
+  "name": "5000-0002-0001 motor shield",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shield",
+  "link": "chassis",
+  "mass": 0.00898
+ },
+ {
+  "name": "endcap",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/endcap",
+  "link": "chassis",
+  "mass": 0.0549
+ },
+ {
+  "name": "Plastic (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Plastic (1)",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "base",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/base",
+  "link": "chassis",
+  "mass": 0.00234
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "5000-0002-0001 motor shaft",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shaft",
+  "link": "chassis",
+  "mass": 0.00066
+ },
+ {
+  "name": "5203-2402-0019 Label",
+  "path": "3200-2627-0003/5203-2402-0019/5203-2402-0019 Label",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "5103 Gearbox Base",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Base",
+  "link": "chassis",
+  "mass": 0.00554
+ },
+ {
+  "name": "5103 Gearbox Barrel (simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel (simple)",
+  "link": "chassis",
+  "mass": 0.08
+ },
+ {
+  "name": "5103 Gearbox Face",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Face",
+  "link": "chassis",
+  "mass": 0.01796
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Shaft (Simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Shaft (Simple)",
+  "link": "chassis",
+  "mass": 0.01464
+ },
+ {
+  "name": "5103 Gearbox Snap Ring",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Snap Ring",
+  "link": "chassis",
+  "mass": 0.00012
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5000-0002-0001 body",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 body",
+  "link": "chassis",
+  "mass": 0.2
+ },
+ {
+  "name": "5000-0002-0001 motor shield",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shield",
+  "link": "chassis",
+  "mass": 0.00898
+ },
+ {
+  "name": "endcap",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/endcap",
+  "link": "chassis",
+  "mass": 0.0549
+ },
+ {
+  "name": "Plastic (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Plastic (1)",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "base",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/base",
+  "link": "chassis",
+  "mass": 0.00234
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "5000-0002-0001 motor shaft",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shaft",
+  "link": "chassis",
+  "mass": 0.00066
+ },
+ {
+  "name": "5203-2402-0019 Label",
+  "path": "3200-2627-0003/5203-2402-0019/5203-2402-0019 Label",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 4e-05
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00019
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0030/SOLID",
+  "link": "chassis",
+  "mass": 0.00347
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 4e-05
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 6e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0030/SOLID",
+  "link": "chassis",
+  "mass": 0.00347
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 4e-05
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0030/SOLID",
+  "link": "chassis",
+  "mass": 0.00347
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 4e-05
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/2303-4008-0030/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.0001
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0030/SOLID",
+  "link": "chassis",
+  "mass": 0.00347
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00023
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00114
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/3307-4008-0010/SOLID",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00023
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/3307-4008-0010/SOLID",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00023
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00068
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/3307-4008-0010/SOLID",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "2806-0005-0004",
+  "path": "3200-2627-0003/3307-4008-0010/2806-0005-0004",
+  "link": "chassis",
+  "mass": 0.00082
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/3307-4008-0010/SOLID",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3309-0108 black plastic chain",
+  "path": "3200-2627-0003/3309-0108 Loop (10T-10T, 144mm)/3309-0108 black plastic chain",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "3626-0014-0096",
+  "path": "3200-2627-0003/3626-0014-0096",
+  "link": "wheel_left_back",
+  "mass": 0.09242
+ },
+ {
+  "name": "3626-0014-0096",
+  "path": "3200-2627-0003/3626-0014-0096",
+  "link": "wheel_left_mid",
+  "mass": 0.09242
+ },
+ {
+  "name": "3626-0014-0096",
+  "path": "3200-2627-0003/3626-0014-0096",
+  "link": "wheel_right_back",
+  "mass": 0.09242
+ },
+ {
+  "name": "3626-0014-0096",
+  "path": "3200-2627-0003/3626-0014-0096",
+  "link": "wheel_right_mid",
+  "mass": 0.09242
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_right_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "COMPOUND",
+  "path": "3200-2627-0003/3624-0014-0096/COMPOUND",
+  "link": "wheel_right_front",
+  "mass": 0.10164
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "path": "3200-2627-0003/3624-0014-0096/90380A346_Phillips Rounded Head Thread-Forming Screws",
+  "link": "wheel_left_front",
+  "mass": 0.00011
+ },
+ {
+  "name": "COMPOUND",
+  "path": "3200-2627-0003/3624-0014-0096/COMPOUND",
+  "link": "wheel_left_front",
+  "mass": 0.10164
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-2640/2824-0001-0060",
+  "link": "roller_bar",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-2640/SOLID",
+  "link": "roller_bar",
+  "mass": 0.08518
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "3618-4008-0016 (Stretched over 8 REX)",
+  "path": "3200-2627-0003/3618-4008-0016 (Stretched over 8 REX)",
+  "link": "roller_bar",
+  "mass": 0.00336
+ },
+ {
+  "name": "1120-0001-0048",
+  "path": "3200-2627-0003/1120-0001-0048",
+  "link": "chassis",
+  "mass": 0.03548
+ },
+ {
+  "name": "1120-0001-0048",
+  "path": "3200-2627-0003/1120-0001-0048",
+  "link": "chassis",
+  "mass": 0.03548
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "chassis",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-0800/2824-0001-0060",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-0800/SOLID",
+  "link": "chassis",
+  "mass": 0.02316
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "chassis",
+  "mass": 0.00071
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00258
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "chassis",
+  "mass": 0.00061
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00258
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1309-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00952
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1309-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00952
+ },
+ {
+  "name": "1121-0001-0048",
+  "path": "3200-2627-0003/1121-0001-0048",
+  "link": "chassis",
+  "mass": 0.01768
+ },
+ {
+  "name": "1121-0001-0048",
+  "path": "3200-2627-0003/1121-0001-0048",
+  "link": "chassis",
+  "mass": 0.01768
+ },
+ {
+  "name": "1143-0003-0096",
+  "path": "3200-2627-0003/1143-0003-0096",
+  "link": "intake_wheels",
+  "mass": 0.02589
+ },
+ {
+  "name": "1143-0003-0096",
+  "path": "3200-2627-0003/1143-0003-0096",
+  "link": "intake_wheels",
+  "mass": 0.02589
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "chassis",
+  "mass": 0.01646
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1205-0001-0005",
+  "path": "3200-2627-0003/1205-0001-0005",
+  "link": "chassis",
+  "mass": 0.00567
+ },
+ {
+  "name": "1120-0008-0216",
+  "path": "3200-2627-0003/1120-0008-0216",
+  "link": "chassis",
+  "mass": 0.14445
+ },
+ {
+  "name": "5103 Gearbox Base",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Base",
+  "link": "chassis",
+  "mass": 0.00554
+ },
+ {
+  "name": "5103 Gearbox Barrel (simple)",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel (simple)",
+  "link": "chassis",
+  "mass": 0.08
+ },
+ {
+  "name": "5103 Gearbox Face",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Face",
+  "link": "chassis",
+  "mass": 0.01796
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Bearing",
+  "link": "chassis",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Shaft (Simple)",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Shaft (Simple)",
+  "link": "chassis",
+  "mass": 0.01464
+ },
+ {
+  "name": "5103 Gearbox Snap Ring",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Snap Ring",
+  "link": "chassis",
+  "mass": 0.00012
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0051/5103-0024-0051/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5000-0002-0001 body",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 body",
+  "link": "chassis",
+  "mass": 0.2
+ },
+ {
+  "name": "5000-0002-0001 motor shield",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 motor shield",
+  "link": "chassis",
+  "mass": 0.00898
+ },
+ {
+  "name": "endcap",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/endcap",
+  "link": "chassis",
+  "mass": 0.0549
+ },
+ {
+  "name": "Plastic (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Plastic (1)",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "base",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/base",
+  "link": "chassis",
+  "mass": 0.00234
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "5000-0002-0001 motor shaft",
+  "path": "3200-2627-0003/5203-2402-0051/5000-0002-0001 Motor/5000-0002-0001 motor shaft",
+  "link": "chassis",
+  "mass": 0.00066
+ },
+ {
+  "name": "5203-2402-0051 Label",
+  "path": "3200-2627-0003/5203-2402-0051/5203-2402-0051 Label",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "intake_wheels",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "intake_wheels",
+  "mass": 0.00043
+ },
+ {
+  "name": "OD",
+  "path": "3200-2627-0003/1611-0514-4008/OD",
+  "link": "intake_wheels",
+  "mass": 0.00096
+ },
+ {
+  "name": "ID",
+  "path": "3200-2627-0003/1611-0514-4008/ID",
+  "link": "intake_wheels",
+  "mass": 0.00043
+ },
+ {
+  "name": "2824-0001-0060",
+  "path": "3200-2627-0003/2106-4008-2400/2824-0001-0060",
+  "link": "intake_wheels",
+  "mass": 0.0003
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2106-4008-2400/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.07724
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "1522-0010-0120",
+  "path": "3200-2627-0003/1522-0010-0120",
+  "link": "intake_wheels",
+  "mass": 0.00086
+ },
+ {
+  "name": "3613-4008-0048",
+  "path": "3200-2627-0003/3613-4008-0048",
+  "link": "intake_wheels",
+  "mass": 0.01725
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 6e-05
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.00063
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.00258
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.00079
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 1e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.0002
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2920-0001-4008/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.00258
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2303-4008-0020/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 0.0
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0020/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 1e-05
+ },
+ {
+  "name": "PATCH",
+  "path": "3200-2627-0003/2303-4008-0020/2806-0005-0004/PATCH",
+  "link": "intake_wheels",
+  "mass": 0.0
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0020/2806-0005-0004/SOLID",
+  "link": "intake_wheels",
+  "mass": 9e-05
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/2303-4008-0020/SOLID",
+  "link": "intake_wheels",
+  "mass": 0.00218
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1309-0016-4008/2800-0004-0014",
+  "link": "chassis",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1309-0016-4008/SOLID",
+  "link": "chassis",
+  "mass": 0.00952
+ },
+ {
+  "name": "2302-0014-0100",
+  "path": "3200-2627-0003/2302-0014-0100",
+  "link": "chassis",
+  "mass": 0.01833
+ },
+ {
+  "name": "1516-4008-0240",
+  "path": "3200-2627-0003/1516-4008-0240",
+  "link": "chassis",
+  "mass": 0.00125
+ },
+ {
+  "name": "1516-4008-0430",
+  "path": "3200-2627-0003/1516-4008-0430",
+  "link": "chassis",
+  "mass": 0.00434
+ },
+ {
+  "name": "1516-4008-0430",
+  "path": "3200-2627-0003/1516-4008-0430",
+  "link": "chassis",
+  "mass": 0.00434
+ },
+ {
+  "name": "1502-0006-0110",
+  "path": "3200-2627-0003/1502-0006-0110",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "1502-0006-0110",
+  "path": "3200-2627-0003/1502-0006-0110",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "1502-0006-0110",
+  "path": "3200-2627-0003/1502-0006-0110",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "1502-0006-0110",
+  "path": "3200-2627-0003/1502-0006-0110",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "1805-0043-0001",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1805-0043-0001",
+  "link": "chassis",
+  "mass": 0.02711
+ },
+ {
+  "name": "IR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/IR",
+  "link": "chassis",
+  "mass": 6e-05
+ },
+ {
+  "name": "OR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/OR",
+  "link": "chassis",
+  "mass": 0.00018
+ },
+ {
+  "name": "1910-0025-0812",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1910-0025-0812",
+  "link": "chassis",
+  "mass": 0.00771
+ },
+ {
+  "name": "2800-0003-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0003-0008",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "1805-0043-0001",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1805-0043-0001",
+  "link": "chassis",
+  "mass": 0.02711
+ },
+ {
+  "name": "IR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/IR",
+  "link": "chassis",
+  "mass": 6e-05
+ },
+ {
+  "name": "OR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/OR",
+  "link": "chassis",
+  "mass": 0.00018
+ },
+ {
+  "name": "1910-0025-0812",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1910-0025-0812",
+  "link": "chassis",
+  "mass": 0.00771
+ },
+ {
+  "name": "2800-0003-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0003-0008",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "Topcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Topcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Midcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Midcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Botcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Botcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Wire Seal",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Wire Seal",
+  "link": "chassis",
+  "mass": 8e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "H25T Spline",
+  "path": "3200-2627-0003/2000-0025-0003/H25T Spline",
+  "link": "chassis",
+  "mass": 0.00074
+ },
+ {
+  "name": "2000-0025-0003 Side Label",
+  "path": "3200-2627-0003/2000-0025-0003/Labels/2000-0025-0003 Side Label",
+  "link": "chassis",
+  "mass": 0.0001
+ },
+ {
+  "name": "2000-0025-0003 Top Label",
+  "path": "3200-2627-0003/2000-0025-0003/Labels/2000-0025-0003 Top Label",
+  "link": "chassis",
+  "mass": 3e-05
+ },
+ {
+  "name": "Topcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Topcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Midcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Midcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Botcase",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Botcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Wire Seal",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Wire Seal",
+  "link": "chassis",
+  "mass": 8e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0003/2000 Series Servo/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "H25T Spline",
+  "path": "3200-2627-0003/2000-0025-0003/H25T Spline",
+  "link": "chassis",
+  "mass": 0.00074
+ },
+ {
+  "name": "2000-0025-0003 Side Label",
+  "path": "3200-2627-0003/2000-0025-0003/Labels/2000-0025-0003 Side Label",
+  "link": "chassis",
+  "mass": 0.0001
+ },
+ {
+  "name": "2000-0025-0003 Top Label",
+  "path": "3200-2627-0003/2000-0025-0003/Labels/2000-0025-0003 Top Label",
+  "link": "chassis",
+  "mass": 3e-05
+ },
+ {
+  "name": "3613-0014-0072",
+  "path": "3200-2627-0003/3613-0014-0072",
+  "link": "chassis",
+  "mass": 0.05354
+ },
+ {
+  "name": "3613-0014-0072",
+  "path": "3200-2627-0003/3613-0014-0072",
+  "link": "chassis",
+  "mass": 0.05354
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "chassis",
+  "mass": 0.01646
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "chassis",
+  "mass": 0.01646
+ },
+ {
+  "name": "1120-0010-0264",
+  "path": "3200-2627-0003/1120-0010-0264",
+  "link": "chassis",
+  "mass": 0.17558
+ },
+ {
+  "name": "1120-0010-0264",
+  "path": "3200-2627-0003/1120-0010-0264",
+  "link": "chassis",
+  "mass": 0.17558
+ },
+ {
+  "name": "1120-0002-0072",
+  "path": "3200-2627-0003/1120-0002-0072",
+  "link": "flywheel",
+  "mass": 0.05105
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "flywheel",
+  "mass": 0.01645
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "chassis",
+  "mass": 0.01646
+ },
+ {
+  "name": "1121-0005-0144",
+  "path": "3200-2627-0003/1121-0005-0144",
+  "link": "chassis",
+  "mass": 0.04981
+ },
+ {
+  "name": "1805-0043-0001",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1805-0043-0001",
+  "link": "chassis",
+  "mass": 0.02711
+ },
+ {
+  "name": "IR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/IR",
+  "link": "chassis",
+  "mass": 6e-05
+ },
+ {
+  "name": "OR",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1600-0412-0008 (For Servoblock)/OR",
+  "link": "chassis",
+  "mass": 0.00018
+ },
+ {
+  "name": "1910-0025-0812",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/1910-0025-0812",
+  "link": "chassis",
+  "mass": 0.00771
+ },
+ {
+  "name": "2800-0003-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0003-0008",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/3217-0001-2501 w.Hardware (2.6)/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "Topcase",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Topcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Midcase",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Midcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Botcase",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Botcase",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Hardware/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Hardware/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Hardware/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Screw",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Hardware/Screw",
+  "link": "chassis",
+  "mass": 9e-05
+ },
+ {
+  "name": "Wire Seal",
+  "path": "3200-2627-0003/2000-0025-0002/2000 Series Servo/Body/Wire Seal",
+  "link": "chassis",
+  "mass": 8e-05
+ },
+ {
+  "name": "H25T Spline",
+  "path": "3200-2627-0003/2000-0025-0002/H25T Spline",
+  "link": "chassis",
+  "mass": 0.00024
+ },
+ {
+  "name": "2000-0025-0002 Side Label",
+  "path": "3200-2627-0003/2000-0025-0002/Labels/2000-0025-0002 Side Label",
+  "link": "chassis",
+  "mass": 0.0001
+ },
+ {
+  "name": "2000-0025-0002 Top Label",
+  "path": "3200-2627-0003/2000-0025-0002/Labels/2000-0025-0002 Top Label",
+  "link": "chassis",
+  "mass": 3e-05
+ },
+ {
+  "name": "1201-0043-0002",
+  "path": "3200-2627-0003/1201-0043-0002",
+  "link": "chassis",
+  "mass": 0.01646
+ },
+ {
+  "name": "5103 Gearbox Base",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Base",
+  "link": "chassis",
+  "mass": 0.00554
+ },
+ {
+  "name": "5103 Gearbox Barrel (simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel (simple)",
+  "link": "flywheel",
+  "mass": 0.08
+ },
+ {
+  "name": "5103 Gearbox Face",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Face",
+  "link": "flywheel",
+  "mass": 0.01796
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "flywheel",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Bearing",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Bearing",
+  "link": "flywheel",
+  "mass": 0.00513
+ },
+ {
+  "name": "5103 Gearbox Shaft (Simple)",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Shaft (Simple)",
+  "link": "flywheel",
+  "mass": 0.01464
+ },
+ {
+  "name": "5103 Gearbox Snap Ring",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Snap Ring",
+  "link": "flywheel",
+  "mass": 0.00012
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "flywheel",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "chassis",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "flywheel",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "flywheel",
+  "mass": 0.00041
+ },
+ {
+  "name": "5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "path": "3200-2627-0003/5203-2402-0019/5103-0024-0019/5103 Gearbox Barrel Screw (M3 x 8mm length Flat Head)_92010A118",
+  "link": "flywheel",
+  "mass": 0.00041
+ },
+ {
+  "name": "5000-0002-0001 body",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 body",
+  "link": "chassis",
+  "mass": 0.2
+ },
+ {
+  "name": "5000-0002-0001 motor shield",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shield",
+  "link": "chassis",
+  "mass": 0.00898
+ },
+ {
+  "name": "endcap",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/endcap",
+  "link": "chassis",
+  "mass": 0.0549
+ },
+ {
+  "name": "Plastic (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Plastic (1)",
+  "link": "chassis",
+  "mass": 0.0003
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "Pin (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/JST-XH-4POS-VERT (1)/Pin (1)",
+  "link": "chassis",
+  "mass": 1e-05
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "base",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/base",
+  "link": "chassis",
+  "mass": 0.00234
+ },
+ {
+  "name": "99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 encoder cap/screw/99461A915_Phillips Rounded Head Thread-Forming Screws (1)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "5000-0002-0001 motor shaft",
+  "path": "3200-2627-0003/5203-2402-0019/5000-0002-0001 Motor/5000-0002-0001 motor shaft",
+  "link": "chassis",
+  "mass": 0.00066
+ },
+ {
+  "name": "5203-2402-0019 Label",
+  "path": "3200-2627-0003/5203-2402-0019/5203-2402-0019 Label",
+  "link": "chassis",
+  "mass": 0.00046
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "flywheel",
+  "mass": 0.00207
+ },
+ {
+  "name": "2800-0004-0014",
+  "path": "3200-2627-0003/1310-0016-4008/2800-0004-0014",
+  "link": "flywheel",
+  "mass": 0.00207
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1310-0016-4008/SOLID",
+  "link": "flywheel",
+  "mass": 0.0179
+ },
+ {
+  "name": "3626-0014-0096",
+  "path": "3200-2627-0003/3626-0014-0096",
+  "link": "flywheel",
+  "mass": 0.09242
+ },
+ {
+  "name": "1121-0005-0144",
+  "path": "3200-2627-0003/1121-0005-0144",
+  "link": "chassis",
+  "mass": 0.04981
+ },
+ {
+  "name": "Strap (Installed)",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2909-0102-0250 (Installed_1209-0001-0001)/Strap (Installed)",
+  "link": "chassis",
+  "mass": 0.0063
+ },
+ {
+  "name": "2909-0102-0250-Loop",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2909-0102-0250 (Installed_1209-0001-0001)/2909-0102-0250-Loop",
+  "link": "chassis",
+  "mass": 0.00109
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "SOLID",
+  "path": "3200-2627-0003/1209-0001-0001 w.Strap w.Hardware/SOLID",
+  "link": "chassis",
+  "mass": 0.07739
+ },
+ {
+  "name": "3100-0012-0020",
+  "path": "3200-2627-0003/3100-0012-0020",
+  "link": "chassis",
+  "mass": 0.49655
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_D)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_D)",
+  "link": "chassis",
+  "mass": 0.00882
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00557
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00557
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00557
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00557
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_C)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_C)",
+  "link": "chassis",
+  "mass": 0.00511
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_C)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_C)",
+  "link": "chassis",
+  "mass": 0.00511
+ },
+ {
+  "name": "1117-0088-0352 (3200-2627-0003_F)",
+  "path": "3200-2627-0003/1117-0088-0352 (3200-2627-0003_F)",
+  "link": "chassis",
+  "mass": 0.00926
+ },
+ {
+  "name": "1117-0088-0352 (3200-2627-0003_G)",
+  "path": "3200-2627-0003/1117-0088-0352 (3200-2627-0003_G)",
+  "link": "chassis",
+  "mass": 0.03605
+ },
+ {
+  "name": "1117-0088-0352 (3200-2627-0003_E)",
+  "path": "3200-2627-0003/1117-0088-0352 (3200-2627-0003_E)",
+  "link": "chassis",
+  "mass": 0.03368
+ },
+ {
+  "name": "1117-0040-0352 (3200-2627-0003_B)",
+  "path": "3200-2627-0003/1117-0040-0352 (3200-2627-0003_B)",
+  "link": "chassis",
+  "mass": 0.00325
+ },
+ {
+  "name": "1117-0216-0352 (3200-2627-0003_H)",
+  "path": "3200-2627-0003/1117-0216-0352 (3200-2627-0003_H)",
+  "link": "chassis",
+  "mass": 0.05554
+ },
+ {
+  "name": "1501-0006-0430",
+  "path": "3200-2627-0003/1501-0006-0430",
+  "link": "chassis",
+  "mass": 0.00265
+ },
+ {
+  "name": "1501-0006-0430",
+  "path": "3200-2627-0003/1501-0006-0430",
+  "link": "chassis",
+  "mass": 0.00265
+ },
+ {
+  "name": "1501-0006-0430",
+  "path": "3200-2627-0003/1501-0006-0430",
+  "link": "chassis",
+  "mass": 0.00265
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2801-0004-0008",
+  "path": "3200-2627-0003/Hardware/2801-0004-0008",
+  "link": "chassis",
+  "mass": 0.00029
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "chassis",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0008",
+  "path": "3200-2627-0003/Hardware/2800-0004-0008",
+  "link": "flywheel",
+  "mass": 0.00164
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "intake_wheels",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "intake_wheels",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "intake_wheels",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "flywheel",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "intake_wheels",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "chassis",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0012",
+  "path": "3200-2627-0003/Hardware/2800-0004-0012",
+  "link": "flywheel",
+  "mass": 0.00195
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0010",
+  "path": "3200-2627-0003/Hardware/2800-0004-0010",
+  "link": "chassis",
+  "mass": 0.00179
+ },
+ {
+  "name": "2800-0004-0020",
+  "path": "3200-2627-0003/Hardware/2800-0004-0020",
+  "link": "chassis",
+  "mass": 0.00256
+ },
+ {
+  "name": "2800-0004-0020",
+  "path": "3200-2627-0003/Hardware/2800-0004-0020",
+  "link": "chassis",
+  "mass": 0.00256
+ },
+ {
+  "name": "2800-0004-0020",
+  "path": "3200-2627-0003/Hardware/2800-0004-0020",
+  "link": "chassis",
+  "mass": 0.00256
+ },
+ {
+  "name": "2800-0004-0020",
+  "path": "3200-2627-0003/Hardware/2800-0004-0020",
+  "link": "chassis",
+  "mass": 0.00256
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "intake_wheels",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "intake_wheels",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "flywheel",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "flywheel",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "flywheel",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2812-0004-0007",
+  "path": "3200-2627-0003/Hardware/2812-0004-0007",
+  "link": "chassis",
+  "mass": 0.001
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2800-0004-0006",
+  "path": "3200-2627-0003/Hardware/2800-0004-0006",
+  "link": "chassis",
+  "mass": 0.00149
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_A)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_A)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_B)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_B)",
+  "link": "chassis",
+  "mass": 0.00016
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_C)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_C)",
+  "link": "chassis",
+  "mass": 0.0002
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_D)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_D)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_D)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_D)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_D)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_D)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_D)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_D)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_E)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_E)",
+  "link": "chassis",
+  "mass": 0.00012
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_E)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_E)",
+  "link": "chassis",
+  "mass": 0.00012
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_F)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_F)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_G)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_G)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_G0)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_G0)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_G1)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_G1)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_H)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_H)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_I)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_I)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_J)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_J)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_K)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_K)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_L)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_L)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_M)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_M)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_N)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_N)",
+  "link": "chassis",
+  "mass": 0.00014
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_O)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_O)",
+  "link": "chassis",
+  "mass": 0.00013
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_P)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_P)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_P)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_P)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_Q)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_Q)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "2909-0101-0100 (3200-2627-0003_Q)",
+  "path": "3200-2627-0003/Zip-Ties/2909-0101-0100 (3200-2627-0003_Q)",
+  "link": "chassis",
+  "mass": 0.00015
+ },
+ {
+  "name": "REV Control Hub (required by the guide, not in the STEP)",
+  "path": "extra",
+  "link": "chassis",
+  "mass": 0.25
+ }
+]

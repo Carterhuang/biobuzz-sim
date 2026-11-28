@@ -1,0 +1,3956 @@
+[
+ {
+  "name": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "link": "chassis",
+  "mass": 0.23018
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.0008
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.0008
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.0008
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long",
+  "link": "chassis",
+  "mass": 0.0431
+ },
+ {
+  "name": "3in Wheel Intergrated 0375 HEX Hub",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4718 3in Stealth Wheel 375 Hex Hub/3in Wheel Intergrated 0375 HEX Hub",
+  "link": "wheel_left_back",
+  "mass": 0.11169
+ },
+ {
+  "name": "3in Tread",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4718 3in Stealth Wheel 375 Hex Hub/3in Tread",
+  "link": "wheel_left_back",
+  "mass": 0.02881
+ },
+ {
+  "name": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "link": "chassis",
+  "mass": 0.05867
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00357
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00363
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00357
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00363
+ },
+ {
+  "name": "am-5209_121T 605-5M-09 (121T) Belt",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5209_121T 605-5M-09 (121T) Belt",
+  "link": "chassis",
+  "mass": 0.02572
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5463_half 3IN Molded Omni Wheel Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-5463_half 3IN Molded Omni Wheel Half",
+  "link": "wheel_left_front",
+  "mass": 0.01139
+ },
+ {
+  "name": "am-5463_half 3IN Molded Omni Wheel Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-5463_half 3IN Molded Omni Wheel Half",
+  "link": "wheel_left_front",
+  "mass": 0.01139
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_left_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_left_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_left_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-4967_hub 3IN Aluminum Omni Wheel 375IN Hex Bore Hub",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-4967_hub 3IN Aluminum Omni Wheel 375IN Hex Bore Hub",
+  "link": "wheel_left_front",
+  "mass": 0.00701
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Mount",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Mount",
+  "link": "chassis",
+  "mass": 0.00676
+ },
+ {
+  "name": "JST-VH-2 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-VH-2 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Magnet",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Magnet",
+  "link": "chassis",
+  "mass": 0.00214
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder PCB",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder PCB",
+  "link": "chassis",
+  "mass": 0.00162
+ },
+ {
+  "name": "am-3104c NeveRest Hex Bare Motor",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Bare Motor",
+  "link": "chassis",
+  "mass": 0.27
+ },
+ {
+  "name": "JST-XH-4 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-XH-4 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00027
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c_cap NeveRest Hex Encoder Cap",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c_cap NeveRest Hex Encoder Cap",
+  "link": "chassis",
+  "mass": 0.00973
+ },
+ {
+  "name": "NeveRest Hex 2 Stage Ring Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex 2 Stage Ring Gear",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "NeveRest Hex Output Block",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex Output Block",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "NeveRest Hex Shaft 375H 1IN Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex Shaft 375H 1IN Long",
+  "link": "chassis",
+  "mass": 0.03953
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "am-3104c_plate NeveRest Hex Motor Plate",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/am-3104c_plate NeveRest Hex Motor Plate",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "12x21x9 Bearing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x21x9 Bearing",
+  "link": "chassis",
+  "mass": 0.00572
+ },
+ {
+  "name": "12x24x6 Bearing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x24x6 Bearing",
+  "link": "chassis",
+  "mass": 0.00981
+ },
+ {
+  "name": "12x18x0.2 Shim",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x18x0.2 Shim",
+  "link": "chassis",
+  "mass": 0.00022
+ },
+ {
+  "name": "12mm External Retaining Ring",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12mm External Retaining Ring",
+  "link": "chassis",
+  "mass": 0.00052
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "am-5017 RoBits 80T or 100T Motor Mount",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-5017 RoBits 80T or 100T Motor Mount",
+  "link": "chassis",
+  "mass": 0.02249
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Left Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "link": "chassis",
+  "mass": 0.23018
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.0008
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.0008
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "3in Wheel Intergrated 0375 HEX Hub",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4718 3in Stealth Wheel 375 Hex Hub/3in Wheel Intergrated 0375 HEX Hub",
+  "link": "wheel_right_back",
+  "mass": 0.11169
+ },
+ {
+  "name": "3in Tread",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4718 3in Stealth Wheel 375 Hex Hub/3in Tread",
+  "link": "wheel_right_back",
+  "mass": 0.02881
+ },
+ {
+  "name": "am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5003-0300 RoBits 0.375 in. Hex Shaft 3 in. Long",
+  "link": "chassis",
+  "mass": 0.0431
+ },
+ {
+  "name": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "link": "chassis",
+  "mass": 0.05867
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00361
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00359
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00361
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "chassis",
+  "mass": 0.00359
+ },
+ {
+  "name": "am-5209_121T 605-5M-09 (121T) Belt",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5209_121T 605-5M-09 (121T) Belt",
+  "link": "chassis",
+  "mass": 0.02572
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5463_half 3IN Molded Omni Wheel Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-5463_half 3IN Molded Omni Wheel Half",
+  "link": "wheel_right_front",
+  "mass": 0.01139
+ },
+ {
+  "name": "am-5463_half 3IN Molded Omni Wheel Half",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-5463_half 3IN Molded Omni Wheel Half",
+  "link": "wheel_right_front",
+  "mass": 0.01139
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-5464 3IN Crowned Omni Roller",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-5464 3IN Crowned Omni Roller",
+  "link": "wheel_right_front",
+  "mass": 0.00603
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-0050 Omni Bushing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-0050 Omni Bushing",
+  "link": "wheel_right_front",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-1019 0125x1000 dowel pin",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/3IN Crowned Roller Assembly/am-1019 0125x1000 dowel pin",
+  "link": "wheel_right_front",
+  "mass": 0.00155
+ },
+ {
+  "name": "am-4967_hub 3IN Aluminum Omni Wheel 375IN Hex Bore Hub",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-4967_hub 3IN Aluminum Omni Wheel 375IN Hex Bore Hub",
+  "link": "wheel_right_front",
+  "mass": 0.00701
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-4967a 3IN Omni 375IN Hex Bore (Single)/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Mount",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Mount",
+  "link": "chassis",
+  "mass": 0.00676
+ },
+ {
+  "name": "JST-VH-2 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-VH-2 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Magnet",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Magnet",
+  "link": "chassis",
+  "mass": 0.00214
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder PCB",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder PCB",
+  "link": "chassis",
+  "mass": 0.00162
+ },
+ {
+  "name": "am-3104c NeveRest Hex Bare Motor",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Bare Motor",
+  "link": "chassis",
+  "mass": 0.27
+ },
+ {
+  "name": "JST-XH-4 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-XH-4 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00027
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c_cap NeveRest Hex Encoder Cap",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c_cap NeveRest Hex Encoder Cap",
+  "link": "chassis",
+  "mass": 0.0106
+ },
+ {
+  "name": "NeveRest Hex 2 Stage Ring Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex 2 Stage Ring Gear",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "NeveRest Hex Output Block",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex Output Block",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "NeveRest Hex Shaft 375H 1IN Long",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/NeveRest Hex Shaft 375H 1IN Long",
+  "link": "chassis",
+  "mass": 0.03953
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "am-3104c_plate NeveRest Hex Motor Plate",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/am-3104c_plate NeveRest Hex Motor Plate",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "12x21x9 Bearing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x21x9 Bearing",
+  "link": "chassis",
+  "mass": 0.00572
+ },
+ {
+  "name": "12x24x6 Bearing",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x24x6 Bearing",
+  "link": "chassis",
+  "mass": 0.00981
+ },
+ {
+  "name": "12x18x0.2 Shim",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12x18x0.2 Shim",
+  "link": "chassis",
+  "mass": 0.00022
+ },
+ {
+  "name": "12mm External Retaining Ring",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/12mm External Retaining Ring",
+  "link": "chassis",
+  "mass": 0.00052
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "M3x32 SHCS_M3x32 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5550_0100_019 NeveRest Hex 19.2 Gearmotor, 1IN Shaft/am-5550g_0100_019 NeveRest Hex 19.2 Gearbox, 1IN Shaft/M3x32 SHCS_M3x32 SHCS",
+  "link": "chassis",
+  "mass": 0.00202
+ },
+ {
+  "name": "am-5017 RoBits 80T or 100T Motor Mount",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5017 RoBits 80T or 100T Motor Mount",
+  "link": "chassis",
+  "mass": 0.02249
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/AndyMark Robits Starter Chassis Half_Right Half/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/AndyMark Robits Starter Chassis/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1750 M3 x 14mm SHCS with patch",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1750 M3 x 14mm SHCS with patch",
+  "link": "chassis",
+  "mass": 0.00105
+ },
+ {
+  "name": "ip-4957-0100 5mm Hex To 375H Adapter",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4957-0100 5mm Hex to 375H Adapter 1IN/ip-4957-0100 5mm Hex To 375H Adapter",
+  "link": "intake_low",
+  "mass": 0.00609
+ },
+ {
+  "name": "am-1027 0.25IN Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1027 0.25IN Flat Washer",
+  "link": "intake_low",
+  "mass": 0.00174
+ },
+ {
+  "name": "am-1520 14-20x0375 BHCS_am-1520 14-20x0375 BHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1520 14-20x0375 BHCS_am-1520 14-20x0375 BHCS",
+  "link": "intake_low",
+  "mass": 0.00336
+ },
+ {
+  "name": "AndyMark Programmable Servo Middle Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Middle Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "AndyMark Programmable Servo Bottom Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Bottom Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "AndyMark Programmable Servo Top Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Top Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "AndyMark Programmable Servo 5mm Hex Output Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo 5mm Hex Output Gear",
+  "link": "chassis",
+  "mass": 0.00113
+ },
+ {
+  "name": "am-5001-0600 RoBits 0.5x0.5x6.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5001-0600 RoBits 0.5x0.5x6.0 Tube",
+  "link": "chassis",
+  "mass": 0.02486
+ },
+ {
+  "name": "am-5001-0200 RoBits 0.5x0.5x2.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5001-0200 RoBits 0.5x0.5x2.0 Tube",
+  "link": "chassis",
+  "mass": 0.00829
+ },
+ {
+  "name": "am-5014 RoBits Single End Bushing Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5014 RoBits Single End Bushing Carrier",
+  "link": "chassis",
+  "mass": 0.00279
+ },
+ {
+  "name": "am-5003-1000 RoBits 0.375 in. Hex Shaft 10 in. Long",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5003-1000 RoBits 0.375 in. Hex Shaft 10 in. Long",
+  "link": "intake_high",
+  "mass": 0.15207
+ },
+ {
+  "name": "am-5003-0800 RoBits 0.375 in. Hex Shaft 8 in. Long",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5003-0800 RoBits 0.375 in. Hex Shaft 8 in. Long",
+  "link": "intake_low",
+  "mass": 0.12093
+ },
+ {
+  "name": "am-5020_30 30T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5020_30 30T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "intake_low",
+  "mass": 0.0223
+ },
+ {
+  "name": "am-5020_50 50T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5020_50 50T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "intake_low",
+  "mass": 0.05288
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "intake_low",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5020_50 50T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5020_50 50T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "intake_low",
+  "mass": 0.05288
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_low",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band",
+  "link": "intake_high",
+  "mass": 0.00067
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band",
+  "link": "intake_low",
+  "mass": 0.00063
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band",
+  "link": "intake_low",
+  "mass": 0.00063
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band",
+  "link": "intake_low",
+  "mass": 0.00063
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band",
+  "link": "intake_low",
+  "mass": 0.00063
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-5006_2x4 RoBits 2x4 Plate",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5006_2x4 RoBits 2x4 Plate",
+  "link": "chassis",
+  "mass": 0.01306
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Right",
+  "link": "intake_high",
+  "mass": 0.00073
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Left",
+  "link": "intake_high",
+  "mass": 0.00052
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Left",
+  "link": "intake_low",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Right",
+  "link": "intake_low",
+  "mass": 0.00048
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Left",
+  "link": "intake_low",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Left",
+  "link": "intake_low",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Left",
+  "link": "intake_low",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Right",
+  "link": "intake_low",
+  "mass": 0.00048
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Right",
+  "link": "intake_low",
+  "mass": 0.00048
+ },
+ {
+  "name": "am-5024_black Intake Lower Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Lower Roller Band Diagonal Right",
+  "link": "intake_low",
+  "mass": 0.00048
+ },
+ {
+  "name": "am-4964 Intake Back Stop 6.0x4.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4964 Intake Back Stop 6.0x4.0",
+  "link": "chassis",
+  "mass": 0.01188
+ },
+ {
+  "name": "am-5011_1x16 RoBits 1x16 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5011_1x16 RoBits 1x16 Beam",
+  "link": "chassis",
+  "mass": 0.03022
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_low",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-5209_45T 225-5M-09 (45T) Belt",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5209_45T 225-5M-09 (45T) Belt",
+  "link": "intake_low",
+  "mass": 0.00961
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "intake_low",
+  "mass": 0.00363
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "intake_low",
+  "mass": 0.00357
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "intake_high",
+  "mass": 0.00363
+ },
+ {
+  "name": "am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4960 14 Tooth 5mm HTD 0375 Hex Pulley (9mm)/am-4960_half 14 Tooth 5mm HTD 0375 Hex Pulley Half",
+  "link": "intake_high",
+  "mass": 0.00357
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5020_60 60T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5020_60 60T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "intake_high",
+  "mass": 0.06699
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-5020_60 60T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5020_60 60T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "intake_high",
+  "mass": 0.06699
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-5014 RoBits Single End Bushing Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5014 RoBits Single End Bushing Carrier",
+  "link": "chassis",
+  "mass": 0.00279
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "intake_high",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "intake_high",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "link": "chassis",
+  "mass": 0.00897
+ },
+ {
+  "name": "am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "link": "chassis",
+  "mass": 0.00897
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00114
+ },
+ {
+  "name": "am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00114
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Right",
+  "link": "intake_high",
+  "mass": 0.00073
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Right",
+  "link": "intake_high",
+  "mass": 0.00073
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Right",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Right",
+  "link": "intake_high",
+  "mass": 0.00073
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Left",
+  "link": "intake_high",
+  "mass": 0.00052
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Left",
+  "link": "intake_high",
+  "mass": 0.00052
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band Diagonal Left",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band Diagonal Left",
+  "link": "intake_high",
+  "mass": 0.00052
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band",
+  "link": "intake_high",
+  "mass": 0.00067
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band",
+  "link": "intake_high",
+  "mass": 0.00067
+ },
+ {
+  "name": "am-5024_black Intake Top Roller Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5024_black Intake Top Roller Band",
+  "link": "intake_high",
+  "mass": 0.00067
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_high",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "intake_high",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "intake_low",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00397
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00397
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "intake_low",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-5006_2x4 RoBits 2x4 Plate",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-5006_2x4 RoBits 2x4 Plate",
+  "link": "chassis",
+  "mass": 0.01306
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Intake/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "link": "chassis",
+  "mass": 0.03315
+ },
+ {
+  "name": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "link": "chassis",
+  "mass": 0.03315
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-5006_4x8 RoBits 4x8 Plate",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5006_4x8 RoBits 4x8 Plate",
+  "link": "chassis",
+  "mass": 0.04658
+ },
+ {
+  "name": "am-5006_4x8 RoBits 4x8 Plate",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5006_4x8 RoBits 4x8 Plate",
+  "link": "chassis",
+  "mass": 0.04658
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "link": "chassis",
+  "mass": 0.01221
+ },
+ {
+  "name": "am-1049 10-32 x 2000 SHCS_am-1049 10-32 x 2000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1049 10-32 x 2000 SHCS_am-1049 10-32 x 2000 SHCS",
+  "link": "chassis",
+  "mass": 0.00791
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5011_1x8 RoBits 1x8 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5011_1x8 RoBits 1x8 Beam",
+  "link": "chassis",
+  "mass": 0.01505
+ },
+ {
+  "name": "am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00114
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-4964 Hopper Floor 9.0x3.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-4964 Hopper Floor 9.0x3.0",
+  "link": "chassis",
+  "mass": 0.01337
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.01811
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-5024_black Hopper Horizontal Twist Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-5024_black Hopper Horizontal Twist Band",
+  "link": "chassis",
+  "mass": 0.00047
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Hopper/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-5005_5x5 RoBits 5x5 Corner Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-5005_5x5 RoBits 5x5 Corner Gusset",
+  "link": "chassis",
+  "mass": 0.02546
+ },
+ {
+  "name": "am-5005_5x5 RoBits 5x5 Corner Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-5005_5x5 RoBits 5x5 Corner Gusset",
+  "link": "chassis",
+  "mass": 0.02546
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5290 AndyMark Flat Pack Battery",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-5290 AndyMark Flat Pack Battery",
+  "link": "chassis",
+  "mass": 0.57
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Electronics/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5002-1550 RoBits 1.0x1.0x15.5 Tube",
+  "link": "chassis",
+  "mass": 0.23018
+ },
+ {
+  "name": "am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-0800 RoBits 0.5x0.5x8.0 Tube",
+  "link": "chassis",
+  "mass": 0.03315
+ },
+ {
+  "name": "am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00397
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-5017 RoBits 80T or 100T Motor Mount",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5017 RoBits 80T or 100T Motor Mount",
+  "link": "chassis",
+  "mass": 0.02249
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Mount",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Mount",
+  "link": "chassis",
+  "mass": 0.00676
+ },
+ {
+  "name": "JST-VH-2 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-VH-2 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Magnet",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Magnet",
+  "link": "chassis",
+  "mass": 0.00214
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder PCB",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder PCB",
+  "link": "chassis",
+  "mass": 0.00162
+ },
+ {
+  "name": "am-3104c NeveRest Hex Bare Motor",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Bare Motor",
+  "link": "chassis",
+  "mass": 0.27
+ },
+ {
+  "name": "JST-XH-4 Connector PCB Mount (Male)",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/JST-XH-4 Connector PCB Mount (Male)",
+  "link": "chassis",
+  "mass": 0.00027
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c NeveRest Hex Encoder Reader",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c NeveRest Hex Encoder Reader",
+  "link": "chassis",
+  "mass": 5e-05
+ },
+ {
+  "name": "am-3104c_cap NeveRest Hex Encoder Cap",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-3104c NeveRest Hex Motor/am-3104c_cap NeveRest Hex Encoder Cap",
+  "link": "chassis",
+  "mass": 0.00979
+ },
+ {
+  "name": "NeveRest Hex 3 Stage Ring Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/NeveRest Hex 3 Stage Ring Gear",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "NeveRest Hex Output Block",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/NeveRest Hex Output Block",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "NeveRest Hex Shaft 375H 1IN Long",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/NeveRest Hex Shaft 375H 1IN Long",
+  "link": "chassis",
+  "mass": 0.03953
+ },
+ {
+  "name": "M3x38 SHCS_M3x38 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/M3x38 SHCS_M3x38 SHCS",
+  "link": "chassis",
+  "mass": 0.00235
+ },
+ {
+  "name": "am-3104c_plate NeveRest Hex Motor Plate",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/am-3104c_plate NeveRest Hex Motor Plate",
+  "link": "chassis",
+  "mass": 0.03
+ },
+ {
+  "name": "12x21x9 Bearing",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/12x21x9 Bearing",
+  "link": "chassis",
+  "mass": 0.00572
+ },
+ {
+  "name": "12x24x6 Bearing",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/12x24x6 Bearing",
+  "link": "chassis",
+  "mass": 0.00981
+ },
+ {
+  "name": "12x18x0.2 Shim",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/12x18x0.2 Shim",
+  "link": "chassis",
+  "mass": 0.00022
+ },
+ {
+  "name": "12mm External Retaining Ring",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/12mm External Retaining Ring",
+  "link": "chassis",
+  "mass": 0.00052
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "3x8 Steel Dowel_93600A303",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/3x8 Steel Dowel_93600A303",
+  "link": "chassis",
+  "mass": 0.00043
+ },
+ {
+  "name": "M3x38 SHCS_M3x38 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/M3x38 SHCS_M3x38 SHCS",
+  "link": "chassis",
+  "mass": 0.00235
+ },
+ {
+  "name": "M3x38 SHCS_M3x38 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/M3x38 SHCS_M3x38 SHCS",
+  "link": "chassis",
+  "mass": 0.00235
+ },
+ {
+  "name": "M3x38 SHCS_M3x38 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5550_0100_051 NeveRest Hex 50.9 Gearmotor, 1IN Shaft/am-5550g_0100_051 NeveRest Hex 50.7 Gearbox, 1IN Shaft/M3x38 SHCS_M3x38 SHCS",
+  "link": "chassis",
+  "mass": 0.00235
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-5021 RoBits Bushing for 0.375IN Hex",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5021 RoBits Bushing for 0.375IN Hex",
+  "link": "chassis",
+  "mass": 0.0032
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-5003-0600 RoBits 0.375 in. Hex Shaft 6 in. Long",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5003-0600 RoBits 0.375 in. Hex Shaft 6 in. Long",
+  "link": "chassis",
+  "mass": 0.0898
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "chassis",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5020_40 40T 20DP 14.5PA 0.50 IN FW 0.375 Hex Gear",
+  "link": "chassis",
+  "mass": 0.03214
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "winder",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5016 RoBits Double End Shaft Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5016 RoBits Double End Shaft Carrier",
+  "link": "winder",
+  "mass": 0.01005
+ },
+ {
+  "name": "am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1699 0.430 ID 0.500 OD 0.500 Long Aluminum Spacer",
+  "link": "winder",
+  "mass": 0.00112
+ },
+ {
+  "name": "am-5016 RoBits Double End Shaft Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5016 RoBits Double End Shaft Carrier",
+  "link": "winder",
+  "mass": 0.01005
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "winder",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1698 0.430 ID 0.500 OD 0.250 Long Aluminum Spacer",
+  "link": "winder",
+  "mass": 0.00056
+ },
+ {
+  "name": "am-5014 RoBits Single End Bushing Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5014 RoBits Single End Bushing Carrier",
+  "link": "catapult_arm",
+  "mass": 0.00279
+ },
+ {
+  "name": "am-5014 RoBits Single End Bushing Carrier",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5014 RoBits Single End Bushing Carrier",
+  "link": "catapult_arm",
+  "mass": 0.00279
+ },
+ {
+  "name": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "link": "catapult_arm",
+  "mass": 0.01658
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "winder",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "winder",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "winder",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "winder",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.01811
+ },
+ {
+  "name": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.01811
+ },
+ {
+  "name": "am-5001-1200 RoBits 0.5x0.5x12.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-1200 RoBits 0.5x0.5x12.0 Tube",
+  "link": "chassis",
+  "mass": 0.04973
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-1000 RoBits 0.5x0.5x10.0 Tube",
+  "link": "chassis",
+  "mass": 0.04144
+ },
+ {
+  "name": "am-5001-1200 RoBits 0.5x0.5x12.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-1200 RoBits 0.5x0.5x12.0 Tube",
+  "link": "chassis",
+  "mass": 0.04973
+ },
+ {
+  "name": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "link": "chassis",
+  "mass": 0.01658
+ },
+ {
+  "name": "am-5011_1x12 RoBits 1x12 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5011_1x12 RoBits 1x12 Beam",
+  "link": "chassis",
+  "mass": 0.02264
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "catapult_arm",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "catapult_arm",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1049 10-32 x 2000 SHCS_am-1049 10-32 x 2000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1049 10-32 x 2000 SHCS_am-1049 10-32 x 2000 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.00791
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "catapult_arm",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "catapult_arm",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "catapult_arm",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "catapult_arm",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "catapult_arm",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5001-1400 RoBits 0.5x0.5x14.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5001-1400 RoBits 0.5x0.5x14.0 Tube",
+  "link": "chassis",
+  "mass": 0.05802
+ },
+ {
+  "name": "am-1700 0.194 ID 0.375 OD 0.250 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1700 0.194 ID 0.375 OD 0.250 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00038
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5024_black Launcher Power Band",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5024_black Launcher Power Band",
+  "link": "chassis",
+  "mass": 0.00028
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-4964 Launcher Hood 14.5x4.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-4964 Launcher Hood 14.5x4.0",
+  "link": "chassis",
+  "mass": 0.02833
+ },
+ {
+  "name": "am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5003-0400 RoBits 0.375 in. Hex Shaft 4 in. Long",
+  "link": "chassis",
+  "mass": 0.05867
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0750 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0750 Screw/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1702 10-32 Female Threaded 2 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00843
+ },
+ {
+  "name": "am-4964 Launcher Guard 15.5x2.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-4964 Launcher Guard 15.5x2.0",
+  "link": "chassis",
+  "mass": 0.01462
+ },
+ {
+  "name": "am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-4107 0.194 ID 0.375 OD 0.750 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00114
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-5011_1x8 RoBits 1x8 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5011_1x8 RoBits 1x8 Beam",
+  "link": "chassis",
+  "mass": 0.01505
+ },
+ {
+  "name": "am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1701 10-32 Female Threaded 1 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.00397
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00152
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "link": "chassis",
+  "mass": 0.00152
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-5004_2x3 RoBits 2x3 L Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5004_2x3 RoBits 2x3 L Gusset",
+  "link": "chassis",
+  "mass": 0.00738
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "chassis",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-5011_1x8 RoBits 1x8 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5011_1x8 RoBits 1x8 Beam",
+  "link": "catapult_arm",
+  "mass": 0.01505
+ },
+ {
+  "name": "am-5011_1x8 RoBits 1x8 Beam",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5011_1x8 RoBits 1x8 Beam",
+  "link": "catapult_arm",
+  "mass": 0.01505
+ },
+ {
+  "name": "am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "link": "catapult_arm",
+  "mass": 0.01221
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-5005_3x3 RoBits 3x3 Corner Gusset",
+  "link": "catapult_arm",
+  "mass": 0.01221
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "catapult_arm",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "catapult_arm",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1041 10-32 x 1250 SHCS_am-1041 10-32 x 1250 SHCS",
+  "link": "catapult_arm",
+  "mass": 0.00543
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "catapult_arm",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/SHCS M3 x 8mm with patch am-1500_am-1500 M3x8mm SHCS (Patched)",
+  "link": "chassis",
+  "mass": 0.00081
+ },
+ {
+  "name": "am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1156 10-32 x 2250 SHCS_am-1156 10-32 x 2250 SHCS",
+  "link": "winder",
+  "mass": 0.00897
+ },
+ {
+  "name": "am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1696 0.194 ID 0.375 OD 1.000 Long Nylon Spacer",
+  "link": "winder",
+  "mass": 0.00152
+ },
+ {
+  "name": "am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1697 0.194 ID 0.375 OD 0.500 Long Nylon Spacer",
+  "link": "winder",
+  "mass": 0.00076
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "winder",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-4964 Launcher Outer Wall 9.5x3.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-4964 Launcher Outer Wall 9.5x3.0",
+  "link": "chassis",
+  "mass": 0.01411
+ },
+ {
+  "name": "am-4964 Launcher Inner Wall 6.0x2.0",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-4964 Launcher Inner Wall 6.0x2.0",
+  "link": "chassis",
+  "mass": 0.00594
+ },
+ {
+  "name": "am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1047 10-32 x 0750 SHCS_am-1047 10-32 x 0750 SHCS",
+  "link": "chassis",
+  "mass": 0.00365
+ },
+ {
+  "name": "am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1704 10-32 Female Threaded 4 in. Long 0.375 in. Round Standoff",
+  "link": "chassis",
+  "mass": 0.01811
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1026 #10 Flat Washer_am-1026 #10 Flat Washer",
+  "link": "chassis",
+  "mass": 0.00092
+ },
+ {
+  "name": "am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/Robits Retention Screw Assembly_0500 Screw/am-1002 10-32 x 0500 SHCS_am-1002 10-32 x 0500 SHCS",
+  "link": "chassis",
+  "mass": 0.00296
+ },
+ {
+  "name": "am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Launcher/am-1014 10-32 x 1500 SHCS_am-1014 10-32 x 1500 SHCS",
+  "link": "chassis",
+  "mass": 0.00616
+ },
+ {
+  "name": "AndyMark Programmable Servo Middle Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Middle Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "AndyMark Programmable Servo Bottom Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Bottom Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "M20X30_1",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/M20X30_1",
+  "link": "chassis",
+  "mass": 0.00011
+ },
+ {
+  "name": "AndyMark Programmable Servo Top Case",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo Top Case",
+  "link": "chassis",
+  "mass": 0.02
+ },
+ {
+  "name": "AndyMark Programmable Servo 5mm Hex Output Gear",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-495X AndyMark Programmable Servo/AndyMark Programmable Servo 5mm Hex Output Gear",
+  "link": "chassis",
+  "mass": 0.00113
+ },
+ {
+  "name": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "link": "chassis",
+  "mass": 0.01658
+ },
+ {
+  "name": "am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-5001-0400 RoBits 0.5x0.5x4.0 Tube",
+  "link": "chassis",
+  "mass": 0.01658
+ },
+ {
+  "name": "am-1750 M3 x 14mm SHCS with patch",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1750 M3 x 14mm SHCS with patch",
+  "link": "chassis",
+  "mass": 0.00105
+ },
+ {
+  "name": "ip-4957-0100 5mm Hex To 375H Adapter",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-4957-0100 5mm Hex to 375H Adapter 1IN/ip-4957-0100 5mm Hex To 375H Adapter",
+  "link": "chassis",
+  "mass": 0.00609
+ },
+ {
+  "name": "am-1027 0.25IN Flat Washer",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1027 0.25IN Flat Washer",
+  "link": "chassis",
+  "mass": 0.00174
+ },
+ {
+  "name": "am-1520 14-20x0375 BHCS_am-1520 14-20x0375 BHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-4957-0100 5mm Hex to 375H Adapter 1IN/am-1520 14-20x0375 BHCS_am-1520 14-20x0375 BHCS",
+  "link": "chassis",
+  "mass": 0.00336
+ },
+ {
+  "name": "am-3571_green 2IN Compliant Wheel (375Hex) Trimmed",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-3571_green 2IN Compliant Wheel (375Hex) Trimmed",
+  "link": "chassis",
+  "mass": 0.01044
+ },
+ {
+  "name": "am-3571_green 2IN Compliant Wheel (375Hex) Trimmed",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-3571_green 2IN Compliant Wheel (375Hex) Trimmed",
+  "link": "chassis",
+  "mass": 0.01044
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1056 10-32 x 1000 SHCS_am-1056 10-32 x 1000 SHCS",
+  "link": "chassis",
+  "mass": 0.00441
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1048 10-32 x 1750 SHCS_am-1048 10-32 x 1750 SHCS",
+  "link": "chassis",
+  "mass": 0.0072
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "path": "Robits BIOBUZZ Robot/Robits BIOBUZZ Flower Mechanism/am-1063 10-32 Nylock Jam Nut_am-1063 10-32 Nylock Jam Nut",
+  "link": "chassis",
+  "mass": 0.00198
+ },
+ {
+  "name": "REV-31-1595 REV Control Hub",
+  "path": "Robits BIOBUZZ Robot/REV-31-1595 REV Control Hub",
+  "link": "chassis",
+  "mass": 0.25
+ }
+]
