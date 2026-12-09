@@ -70,6 +70,20 @@ The vendor STEP files are used unmodified. Where a vendor doesn't publish a numb
 exit speed, the sim uses a value that makes the vendor's own AUTO shot from its documented start position
 score. The ranges that work are listed in [docs/TECHNICAL.md](docs/TECHNICAL.md).
 
+## Study: where should each robot shoot from?
+
+About 64,000 simulated shots map where each starter bot can score, with realistic parking error.
+The full write-up is in **[docs/STRATEGY_STUDY.md](docs/STRATEGY_STUDY.md)**.
+
+- **REV and goBILDA (flywheels)** score close to 100% from a wide band 1.0–1.2 m from the upward CELL, so
+  the spot to pick is the one that saves the most driving.
+- **AndyMark (catapult)** has a fixed range and scores only from a thin strip along the walls, at up to
+  about 90%.
+- **Which CELL is up matters:** with the far CELL up, the best spots are next to the red LOADING ZONE, and
+  a collect-and-shoot trip from there takes about half as long.
+
+<p align="center"><img src="docs/img/shot_map_gobilda.png" width="720" alt="goBILDA shot map: hit rate by field position for both HIVE states"></p>
+
 ## Quick start
 
 Tested on Ubuntu with Python 3.11.
@@ -109,7 +123,7 @@ tools/     CAD conversion, field and robot builders, calibration, rendering, web
 sim/       generated MuJoCo models and meshes
 cad/       BIOBUZZ field and REV robot CAD package
 tests/     automated checks for all three robots
-docs/      technical reference and README images
+docs/      technical reference, strategy study and images
 ```
 
 ## Technical details

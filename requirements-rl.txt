@@ -1,0 +1,4 @@
+# Part 2 of docs/STRATEGY_STUDY.md (tools/rl_strategy.py). CPU torch: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+stable-baselines3==2.9.2
+gymnasium==1.4.0

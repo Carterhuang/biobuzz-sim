@@ -206,7 +206,13 @@ def build_xml(robot_pose=None, design=None):
 
 
 def load_model(**kw):
-    import mujoco
+    """Compile the world. The XML goes to a per-process file first (parallel workers loading at once must
+    never read a half-written file), then is moved to sim/_world_<design>.xml for inspection."""
+    import mujoco, os
     path = SIM / f"_world_{kw.get('design') or 'rev'}.xml"
-    path.write_text(build_xml(**kw))
-    return mujoco.MjModel.from_xml_path(str(path))
+    tmp = path.with_name(f"{path.stem}.{os.getpid()}.tmp.xml")
+    tmp.write_text(build_xml(**kw))
+    try:
+        return mujoco.MjModel.from_xml_path(str(tmp))
+    finally:
+        os.replace(tmp, path)

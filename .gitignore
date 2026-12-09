@@ -7,3 +7,4 @@ cad_src/
 sim/_world_*.xml
 *.pyc
 .vscode/
+sim/analysis/study.log
